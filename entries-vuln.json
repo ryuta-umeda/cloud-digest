@@ -1,5 +1,11 @@
 [
   {
+    "id": "vuln-2026-12-01",
+    "title": "【クラウド脆弱性ダイジェスト 12/1】",
+    "published": "2026-12-01T00:00:00+09:00",
+    "body": "【クラウド脆弱性ダイジェスト 12/1】\n📰 今日の 2 件\n🟡 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)（JPCERT/CC）\n🔴 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools（AWS Security Bulletins）\n\n━━━━━━━━━━\n\n▼ 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)\n🔗 元記事：https://www.jpcert.or.jp/at/2026/at260036.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "vuln-2026-11-27",
     "title": "【クラウド脆弱性ダイジェスト 11/27】",
     "published": "2026-11-27T00:00:00+09:00",

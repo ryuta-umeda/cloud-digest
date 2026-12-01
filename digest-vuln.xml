@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-11-27T00:00:00+09:00</updated><entry><id>vuln-2026-11-27</id><title>【クラウド脆弱性ダイジェスト 11/27】</title><updated>2026-11-27T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 11/27】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-01T00:00:00+09:00</updated><entry><id>vuln-2026-12-01</id><title>【クラウド脆弱性ダイジェスト 12/1】</title><updated>2026-12-01T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/1】
+📰 今日の 2 件
+🟡 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)（JPCERT/CC）
+🔴 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools（AWS Security Bulletins）
+
+━━━━━━━━━━
+
+▼ 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
+🔗 元記事：https://www.jpcert.or.jp/at/2026/at260036.html
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-11-27</id><title>【クラウド脆弱性ダイジェスト 11/27】</title><updated>2026-11-27T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 11/27】
 今日の 1 件
 1. VMware製品の複数脆弱性（Google Cloud Security Bulletins）
 
