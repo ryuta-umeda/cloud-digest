@@ -1,5 +1,11 @@
 [
   {
+    "id": "vuln-2026-12-03",
+    "title": "【クラウド脆弱性ダイジェスト 12/3】",
+    "published": "2026-12-03T00:00:00+09:00",
+    "body": "【クラウド脆弱性ダイジェスト 12/3】\n📰 今日の 8 件\n🔴 1. AWS postgresql-logfdwの脆弱性（AWS Security Bulletins）\n🔴 2. AWS Language Serversの脆弱性（AWS Security Bulletins）\n🟡 3. GeoServerに複数の脆弱性（JPCERT/CC）\n🟡 4. 複数のJenkinsプラグインの脆弱性（JPCERT/CC）\n🟡 5. Apache Tomcatの複数の脆弱性（JPCERT/CC）\n🟡 6. OpenSSLに複数の脆弱性（JPCERT/CC）\n🟡 7. 複数のVMware製品の脆弱性（JPCERT/CC）\n🟡 8. 複数のElastic製品の脆弱性（JPCERT/CC）\n\n━━━━━━━━━━\n\n▼ 1. AWS postgresql-logfdwの脆弱性\npostgresql-logfdwのバージョン1.5未満において、ファイル名の検証不備による相対パスパースラルの脆弱性が特定されました。log_fdw権限を持つ非スーパーユーザーロールが、設定されたログ以外のファイルを読み取れる可能性があります。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. AWS Language Serversの脆弱性\nLanguage Servers for AWSにおいて、MCPサーバーの同意チェック、コードレビューツール、シンボリックリンクのワークスペース境界チェックに関する5つの脆弱性が確認されました。これらはバージョン1.81.0などで修正されています。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. GeoServerに複数の脆弱性\nJPCERT/CCのWeekly Reportによると、GeoServerに複数の脆弱性が存在することが確認されています。詳細については関連情報を参照してください。\n🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#1\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. 複数のJenkinsプラグインの脆弱性\nJPCERT/CCのWeekly Reportにおいて、複数のJenkinsプラグインに脆弱性が存在することが報告されています。詳細は提供されたリンク先を参照してください。\n🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#3\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. Apache Tomcatの複数の脆弱性\nJPCERT/CCのWeekly Reportによると、Apache Tomcatに複数の脆弱性が確認されています。影響や詳細情報の確認が推奨されます。\n🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#5\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 6. OpenSSLに複数の脆弱性\nJPCERT/CCのWeekly Reportにおいて、OpenSSLに複数の脆弱性が存在することが公表されています。詳細な情報は記載のURLより確認できます。\n🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#6\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 7. 複数のVMware製品の脆弱性\nJPCERT/CCのWeekly Reportによると、複数のVMware製品に脆弱性が確認されています。詳細については該当のレポートを参照してください。\n🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#7\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 8. 複数のElastic製品の脆弱性\nJPCERT/CCのWeekly Reportにおいて、複数のElastic製品に脆弱性が存在することが報告されています。詳細はJPCERT/CCのページをご確認ください。\n🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#12\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "vuln-2026-12-01",
     "title": "【クラウド脆弱性ダイジェスト 12/1】",
     "published": "2026-12-01T00:00:00+09:00",

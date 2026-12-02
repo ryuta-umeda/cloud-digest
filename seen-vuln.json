@@ -1,13 +1,15 @@
 {
-  "last_run": "2026-12-01T08:59:03.907734+00:00",
+  "last_run": "2026-12-02T15:40:12.655288+00:00",
   "seen": {
     "AWS Security Bulletins:007dfd39f2506be6dbbaf22ea8e4d6fa10eedc89": "2026-11-20",
     "AWS Security Bulletins:03b8e5415a84f10f40f3c028b5672da74c360f5b": "2026-11-26",
     "AWS Security Bulletins:0bada62e5376e7ff04ad2589232c726edc9d9ec3": "2026-11-24",
     "AWS Security Bulletins:24fde24e1c343ffce5617fb9bccf5941e64f535b": "2026-11-19",
     "AWS Security Bulletins:301f9fb3aad7770755b621802a7ed8afd52f016f": "2026-12-01",
+    "AWS Security Bulletins:30e7f0996303be5c9708cf4dea67bd74b30915c3": "2026-12-02",
     "AWS Security Bulletins:465c3dbae5c9b8fe3b3dae9fb6fd5bf9be0aaac4": "2026-11-18",
     "AWS Security Bulletins:54788f8c676b1547122542050a6b12ac04d037ea": "2026-11-17",
+    "AWS Security Bulletins:6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a": "2026-12-02",
     "AWS Security Bulletins:7508e4544fcccf81041fa1786a819a3a7ef0fcd0": "2026-11-23",
     "AWS Security Bulletins:894e27f00a93648d0c5efbc5ac12da50db16c339": "2026-11-25",
     "AWS Security Bulletins:8a3ba16e94b79cd525d1214a165327e022b528b7": "2026-11-25",
@@ -110,6 +112,21 @@
     "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261126.html#6": "2026-11-26",
     "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261126.html#7": "2026-11-26",
     "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261126.html#8": "2026-11-26",
-    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261126.html#9": "2026-11-26"
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261126.html#9": "2026-11-26",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#1": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#10": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#11": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#12": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#13": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#14": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#15": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#2": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#3": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#4": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#5": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#6": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#7": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#8": "2026-12-02",
+    "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261202.html#9": "2026-12-02"
   }
 }

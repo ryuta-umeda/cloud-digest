@@ -1,5 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-01T00:00:00+09:00</updated><entry><id>vuln-2026-12-01</id><title>【クラウド脆弱性ダイジェスト 12/1】</title><updated>2026-12-01T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/1】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-03T00:00:00+09:00</updated><entry><id>vuln-2026-12-03</id><title>【クラウド脆弱性ダイジェスト 12/3】</title><updated>2026-12-03T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/3】
+📰 今日の 8 件
+🔴 1. AWS postgresql-logfdwの脆弱性（AWS Security Bulletins）
+🔴 2. AWS Language Serversの脆弱性（AWS Security Bulletins）
+🟡 3. GeoServerに複数の脆弱性（JPCERT/CC）
+🟡 4. 複数のJenkinsプラグインの脆弱性（JPCERT/CC）
+🟡 5. Apache Tomcatの複数の脆弱性（JPCERT/CC）
+🟡 6. OpenSSLに複数の脆弱性（JPCERT/CC）
+🟡 7. 複数のVMware製品の脆弱性（JPCERT/CC）
+🟡 8. 複数のElastic製品の脆弱性（JPCERT/CC）
+
+━━━━━━━━━━
+
+▼ 1. AWS postgresql-logfdwの脆弱性
+postgresql-logfdwのバージョン1.5未満において、ファイル名の検証不備による相対パスパースラルの脆弱性が特定されました。log_fdw権限を持つ非スーパーユーザーロールが、設定されたログ以外のファイルを読み取れる可能性があります。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. AWS Language Serversの脆弱性
+Language Servers for AWSにおいて、MCPサーバーの同意チェック、コードレビューツール、シンボリックリンクのワークスペース境界チェックに関する5つの脆弱性が確認されました。これらはバージョン1.81.0などで修正されています。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. GeoServerに複数の脆弱性
+JPCERT/CCのWeekly Reportによると、GeoServerに複数の脆弱性が存在することが確認されています。詳細については関連情報を参照してください。
+🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#1
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. 複数のJenkinsプラグインの脆弱性
+JPCERT/CCのWeekly Reportにおいて、複数のJenkinsプラグインに脆弱性が存在することが報告されています。詳細は提供されたリンク先を参照してください。
+🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#3
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. Apache Tomcatの複数の脆弱性
+JPCERT/CCのWeekly Reportによると、Apache Tomcatに複数の脆弱性が確認されています。影響や詳細情報の確認が推奨されます。
+🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#5
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 6. OpenSSLに複数の脆弱性
+JPCERT/CCのWeekly Reportにおいて、OpenSSLに複数の脆弱性が存在することが公表されています。詳細な情報は記載のURLより確認できます。
+🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#6
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 7. 複数のVMware製品の脆弱性
+JPCERT/CCのWeekly Reportによると、複数のVMware製品に脆弱性が確認されています。詳細については該当のレポートを参照してください。
+🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#7
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 8. 複数のElastic製品の脆弱性
+JPCERT/CCのWeekly Reportにおいて、複数のElastic製品に脆弱性が存在することが報告されています。詳細はJPCERT/CCのページをご確認ください。
+🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#12
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-12-01</id><title>【クラウド脆弱性ダイジェスト 12/1】</title><updated>2026-12-01T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/1】
 📰 今日の 2 件
 🟡 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)（JPCERT/CC）
 🔴 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools（AWS Security Bulletins）

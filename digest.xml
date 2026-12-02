@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-01T00:00:00+09:00</updated><entry><id>digest-2026-12-01</id><title>【クラウドダイジェスト 12/1】</title><updated>2026-12-01T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/1】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-03T00:00:00+09:00</updated><entry><id>digest-2026-12-03</id><title>【クラウドダイジェスト 12/3】</title><updated>2026-12-03T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/3】
+📰 今日の 5 件
+🔵 1. Amazon Ergo公開（Publickey）
+🟠 2. AI活用コンプライアンスサービス（AWS What's New）
+🟠 3. AthenaがDuckDBに対応（AWS What's New）
+🔵 4. マルチクラウドのAIエージェント管理（Publickey）
+🟠 5. 高頻度Graviton5インスタンス（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. Amazon Ergo公開
+AWSがソフトウェア開発やAIエージェント向けに最適化された、独自開発のオープンウェイト推論モデル「Amazon Ergo」を発表しました。
+🔗 元記事：https://www.publickey1.jp/blog/26/awsamazon_ergoai.html
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. AI活用コンプライアンスサービス
+AWS Assuranceが一般提供を開始しました。AIにより証拠収集の負担を軽減し、15以上の規制フレームワークに対する監査準備を継続的にサポートします。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. AthenaがDuckDBに対応
+Amazon AthenaがDuckDBエンジンを搭載し、プレビューとして提供開始されました。大規模データセットでのクエリ速度向上とコスト削減を実現します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. マルチクラウドのAIエージェント管理
+AWS、Azure、Google Cloud上で稼働するすべてのAIエージェントを自動検出・把握する「AWS Continuum for agents」がプレビュー公開されました。
+🔗 元記事：https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. 高頻度Graviton5インスタンス
+電子設計自動化（EDA）やリレーショナルデータベース向けに最適化された、高頻度Graviton5プロセッサ搭載のEC2 X9gdzインスタンスがプレビュー発表されました。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-01</id><title>【クラウドダイジェスト 12/1】</title><updated>2026-12-01T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/1】
 📰 今日の 5 件
 🟠 1. EBSがAdaptive Volumesを発表（AWS What's New）
 🟠 2. EBSがマルチAZボリュームに対応（AWS What's New）
@@ -404,35 +442,5 @@ Amazon FSx for Lustreは、インテリジェント階層化ファイルシス�
 5. Google Antigravity、クラウド上でAIエージェントが働く「リモートエージェント」機能を搭載。就業時間外でもAIエージェントは働き続ける
 GoogleのAIエージェント開発環境「Antigravity」に「リモートエージェント」機能が搭載されました。クラウド上でAIエージェントが就業時間外も含めて継続的に働き続けることが可能になります。
 → https://www.publickey1.jp/blog/26/google_antigravityaiai.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-12</id><title>【クラウドダイジェスト 11/12】</title><updated>2026-11-12T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/12】
-今日の 5 件
-1. DeepSeek最新モデルが利用可能（AWS What's New）
-2. AWS Cloud WANがFlow Logsに対応（AWS What's New）
-3. EKSのetcdデータベースが容量拡大（AWS What's New）
-4. EKS Auto ModeでPod用セキュリティグループ対応（AWS What's New）
-5. AWS Nitro Sandboxes提供開始（Publickey）
-
-──────────
-
-1. DeepSeek-V4-Pro, DeepSeek-V4-Flash, and DeepSeek-V4.1-Flash models now available on Amazon SageMaker JumpStart
-Amazon SageMaker JumpStartでDeepSeekのV4-Pro、V4-Flash、V4.1-Flashモデルが利用可能になりました。推論やコーディングなどのワークロードで高い効率性と性能を発揮します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/01/deepseek-v4-pro-v4-flash-v4.1-flash-on-sagemaker-jumpstart/
-
-2. AWS Cloud WAN now supports Flow Logs
-AWS Cloud WANがVPC Flow Logsをサポートし、グローバルネットワーク全体のIPトラフィックを一元的に可視化できるようになりました。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/aws-cloud-wan-flow-logs/
-
-3. Amazon EKS Provisioned Control Plane now offers a 24 GB etcd database on 4XL and 8XL tiers
-Amazon EKSのプロビジョンドコントロールプレーンで、4XLおよび8XLTierのetcdデータベースが最大24GBに拡張されました。より大規模なクラスターの実行が可能になります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-provisioned-control-plane-larger-etcd-database/
-
-4. Amazon EKS Auto Mode now supports security groups for Pods
-Amazon EKS Auto ModeがPod用セキュリティグループをサポートしました。同一ノード上の異なるワークロードに個別のセキュリティルールを適用できます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-auto-mode-security-groups-for-pods/
-
-5. AWS、AIエージェント向けに強力な隔離環境とネイティブなEC2性能を備えた軽量VM「AWS Nitro Sandboxes」提供開始
-AWSが、EC2インスタンス上でネイティブに近い性能と強力なハードウェアレベルの隔離環境を備えたAIエージェント向けの軽量仮想マシンを提供開始しました。
-→ https://www.publickey1.jp/blog/26/awsaiec2vmaws_nitro_sandboxes.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
