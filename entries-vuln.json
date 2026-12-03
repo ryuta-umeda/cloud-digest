@@ -1,5 +1,11 @@
 [
   {
+    "id": "vuln-2026-12-04",
+    "title": "【クラウド脆弱性ダイジェスト 12/4】",
+    "published": "2026-12-04T00:00:00+09:00",
+    "body": "【クラウド脆弱性ダイジェスト 12/4】\n📰 今日の 3 件\n🔴 1. macOS版Strands Boxのパス処理の不備（AWS Security Bulletins）\n🔴 2. 【修正】Strands Boxの脆弱性（AWS Security Bulletins）\n🔴 3. AWS HealthOmics MCP Serverの不安全な検索パス（AWS Security Bulletins）\n\n━━━━━━━━━━\n\n▼ 1. macOS版Strands Boxのパス処理の不備\nmacOS版Strands Boxのプライベート状態保護において、ファイルシステム権限の確認時にパスがテキストとして比較されていました。代替パス表記を用いた権限付与が許可される可能性があり、ローカルの攻撃者に悪用されるおそれがあります。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. 【修正】Strands Boxの脆弱性\nmacOS版Strands Boxにおけるプライベート状態保護の不備に関する修正情報です。ファイルシステム権限の確認におけるパス比較の問題により、代替パスを通じた不適切なアクセスが許可される可能性があります。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. AWS HealthOmics MCP Serverの不安全な検索パス\nワークフローの構文解析時に、バンドル内のPythonファイルをリンターの代わりに読み込んでしまう問題が確認されました。細工されたワークフローバンドルにより、MCPサーバーを実行しているユーザーの権限で任意のコードが実行される可能性があります。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "vuln-2026-12-03",
     "title": "【クラウド脆弱性ダイジェスト 12/3】",
     "published": "2026-12-03T00:00:00+09:00",
