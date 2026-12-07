@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-04T00:00:00+09:00</updated><entry><id>digest-2026-12-04</id><title>【クラウドダイジェスト 12/4】</title><updated>2026-12-04T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/4】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-07T00:00:00+09:00</updated><entry><id>digest-2026-12-07</id><title>【クラウドダイジェスト 12/7】</title><updated>2026-12-07T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/7】
+📰 今日の 4 件
+🟠 1. AWS Interconnectが提供開始（AWS What's New）
+🟠 2. Amazon BedrockでGLM 5.4が利用可能に（AWS What's New）
+🔵 3. ターミナルマルチプレクサ「Rex」Mac版リリース（Publickey）
+🔵 4. Next.js 16.5でGo言語による開発が可能に（Publickey）
+
+━━━━━━━━━━
+
+▼ 1. AWS Interconnectが提供開始
+Megaportのネットワークを利用し、データセンターや拠点からAWSへの管理されたプライベート接続が一般提供開始されました。クロスコネクトの注文やルーターの設定不要で、物理的に異なる2か所でプロビジョニングされます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Amazon BedrockでGLM 5.4が利用可能に
+Z.aiのフラグシップモデル「GLM 5.4」がAmazon Bedrockで一般提供開始されました。従来のソフトウェア開発に加え、ゲーム構築や動画作成、3D・機械モデル設計などのタスクをサポートします。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. ターミナルマルチプレクサ「Rex」Mac版リリース
+ミッチェル・ハシモト氏が開発を主導するSuperlogical初のプロダクト「Rex」のMac版が正式リリースされました。Windows版もアーリーアクセスとして提供が開始されています。
+🔗 元記事：https://www.publickey1.jp/blog/26/rexmacwindows.html
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Next.js 16.5でGo言語による開発が可能に
+VercelはWebアプリケーションフレームワークの最新版「Next.js 16.5」をリリースしました。これによりGo言語によるWebアプリケーション開発が可能となっています。
+🔗 元記事：https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-04</id><title>【クラウドダイジェスト 12/4】</title><updated>2026-12-04T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/4】
 📰 今日の 5 件
 🟠 1. Aurora PostgreSQLがS3 Tables統合に対応（AWS What's New）
 🟠 2. AWS AI FactoriesでClaudeやOpenAIモデルを提供（AWS What's New）
@@ -420,35 +451,5 @@ AWS IAM Identity CenterがインターフェイスVPCエンドポイントおよ
 5. 軽量なマイクロVMでネイティブよりアプリを高速起動できる「Hyperlight-Unikraft」登場
 Linuxアプリケーションを再コンパイルせずに、Unikernelのような軽量な実行環境で仮想マシンの堅牢な隔離環境とともに実行できる技術が登場しました。ネイティブよりも高速なアプリケーション起動を実現します。
 → https://www.publickey1.jp/blog/26/vmhyperlight-unikraft.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-16</id><title>【クラウドダイジェスト 11/16】</title><updated>2026-11-16T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/16】
-今日の 5 件
-1. Aurora PostgreSQLの迅速な設定（AWS What's New）
-2. RDS for Oracleの停止時間短縮（AWS What's New）
-3. Security Hubの組織ポリシー対応（AWS What's New）
-4. Secrets Managerのクロスアカウント複製（AWS What's New）
-5. Google Cloud VMの統合管理（AWS What's New）
-
-──────────
-
-1. Aurora PostgreSQL with express configuration now supported in CloudFormation
-AWS CloudFormationでのAurora PostgreSQLの迅速な設定が可能になりました。インフラストラクチャのデプロイを自動化し、数秒でサーバーレスデータベースを作成してクエリを実行できます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-postgresql-cloudformation/
-
-2. Amazon RDS for Oracle reduces downtime for automatic minor version upgrades and scheduled maintenance
-Amazon RDS for Oracleは、自動マイナーバージョンアップグレードやスケジュールされたメンテナンス時のダウンタイムを削減します。アプリケーションへの影響を抑えながら最新バージョンへの維持が容易になります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-reduces-maintenance-downtime-for-amvu-scheduled-upgrades/
-
-3. AWS Security Hub CSPM now supports centralized configuration with AWS Organizations declarative policies
-AWS Security Hub CSPMがAWS Organizationsの宣言的ポリシーをサポートしました。組織内の全アカウントとリージョンで構成の統一と設定ドリフトの防止が可能になります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/
-
-4. AWS Secrets Manager now supports cross-account replication
-AWS Secrets Managerがクロスアカウント複製をサポートしました。セカンダリAWSアカウントでプライマリシークレットの同期コピーを維持し、バックアップや災害復旧に活用できます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/secrets-manager-cross-account/
-
-5. AWS Systems Manager simplifies onboarding of Google Cloud VMs for centralized management
-AWS Systems Manager Cloud ConnectorがGoogle Cloudに対応しました。手動のエージェントインストールなしで既存のGoogle Cloud VMを接続し、一元管理が可能になります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-google-cloud-support/
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
