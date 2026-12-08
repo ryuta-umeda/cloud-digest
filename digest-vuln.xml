@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-04T00:00:00+09:00</updated><entry><id>vuln-2026-12-04</id><title>【クラウド脆弱性ダイジェスト 12/4】</title><updated>2026-12-04T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/4】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-08T00:00:00+09:00</updated><entry><id>vuln-2026-12-08</id><title>【クラウド脆弱性ダイジェスト 12/8】</title><updated>2026-12-08T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/8】
+📰 今日の 2 件
+🟢 1. Istioの複数脆弱性（Google Cloud Security Bulletins）
+🟢 2. BigQuery Studio等の脆弱性（Google Cloud Security Bulletins）
+
+━━━━━━━━━━
+
+▼ 1. Istioの複数脆弱性
+Istioにおいて複数のセキュリティ脆弱性が発見されました。詳細や手順については、Cloud Service Meshのセキュリティbulletinをご参照ください。
+🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-093
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. BigQuery Studio等の脆弱性
+Gitのブランチ処理におけるパストラバーサル脆弱性が発見されました。認証されたリモート攻撃者が他テナントのリポジトリ内ファイルを削除できる可能性がありました。
+🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-092
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-12-04</id><title>【クラウド脆弱性ダイジェスト 12/4】</title><updated>2026-12-04T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/4】
 📰 今日の 3 件
 🔴 1. macOS版Strands Boxのパス処理の不備（AWS Security Bulletins）
 🔴 2. 【修正】Strands Boxの脆弱性（AWS Security Bulletins）

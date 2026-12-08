@@ -1,5 +1,11 @@
 [
   {
+    "id": "vuln-2026-12-08",
+    "title": "【クラウド脆弱性ダイジェスト 12/8】",
+    "published": "2026-12-08T00:00:00+09:00",
+    "body": "【クラウド脆弱性ダイジェスト 12/8】\n📰 今日の 2 件\n🟢 1. Istioの複数脆弱性（Google Cloud Security Bulletins）\n🟢 2. BigQuery Studio等の脆弱性（Google Cloud Security Bulletins）\n\n━━━━━━━━━━\n\n▼ 1. Istioの複数脆弱性\nIstioにおいて複数のセキュリティ脆弱性が発見されました。詳細や手順については、Cloud Service Meshのセキュリティbulletinをご参照ください。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-093\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. BigQuery Studio等の脆弱性\nGitのブランチ処理におけるパストラバーサル脆弱性が発見されました。認証されたリモート攻撃者が他テナントのリポジトリ内ファイルを削除できる可能性がありました。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-092\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "vuln-2026-12-04",
     "title": "【クラウド脆弱性ダイジェスト 12/4】",
     "published": "2026-12-04T00:00:00+09:00",

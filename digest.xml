@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-07T00:00:00+09:00</updated><entry><id>digest-2026-12-07</id><title>【クラウドダイジェスト 12/7】</title><updated>2026-12-07T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/7】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-08T00:00:00+09:00</updated><entry><id>digest-2026-12-08</id><title>【クラウドダイジェスト 12/8】</title><updated>2026-12-08T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/8】
+📰 今日の 5 件
+🟠 1. Amazon MSK Expressのアップデート（AWS What's New）
+🟠 2. Amazon Bedrockの新コンソール登場（AWS What's New）
+🟠 3. Claude Sonnet 5.5が日本国内で利用可能（AWS What's New）
+🔵 4. SalesforceとOpenAIが「ChatGPTforce」発表（Publickey）
+🔵 5. KubeVirtがCNCFの卒業プロジェクトに昇格（Publickey）
+
+━━━━━━━━━━
+
+▼ 1. Amazon MSK Expressのアップデート
+Amazon MSKのExpressブローカーがDeleteRecords APIをサポートしました。 指定したオフセットより前のレコードを削除可能になり、ストレージコストの削減に寄与します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Amazon Bedrockの新コンソール登場
+モデルの発見から評価、APIアクセス、モニタリングまでを統合した新しいAmazon Bedrockコンソールが発表されました。 組織全体での生成AIアプリケーションの構築と展開を効率化します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. Claude Sonnet 5.5が日本国内で利用可能
+Amazon Bedrockの日本リージョン間推論プロファイルに対応し、Claude Sonnet 5.5が利用可能になりました。 東京と大阪間でリクエストをルーティングしつつ、データは日本国内に保持されます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. SalesforceとOpenAIが「ChatGPTforce」発表
+SalesforceとOpenAIが提携を強化し、両社プロダクトを統合した「ChatGPTforce」を発表しました。 Salesforceの状況把握や見積もり作成などの営業対応をChatGPTを通じて実現します。
+🔗 元記事：https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. KubeVirtがCNCFの卒業プロジェクトに昇格
+Kubernetes上で仮想マシンを扱える「KubeVirt」が十分成熟したとして、CNCFの卒業プロジェクトになりました。 今後はGPU対応の改善や機密機能などのさらなる強化が継続されます。
+🔗 元記事：https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-07</id><title>【クラウドダイジェスト 12/7】</title><updated>2026-12-07T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/7】
 📰 今日の 4 件
 🟠 1. AWS Interconnectが提供開始（AWS What's New）
 🟠 2. Amazon BedrockでGLM 5.4が利用可能に（AWS What's New）
@@ -421,35 +459,5 @@ Amazon BedrockでOpenAIの「GPT-6.2 Astra」および「GPT-6.2 Sol」が一般
 5. ［速報］マイクロソフト、コーディング用AIモデルとして高性能かつ低価格「MAI Code 2」「MAI Code 2 Flash」発表
 マイクロソフトは年次イベント「Microsoft Ignite 2026」において、コーディング用AIモデルのフラグシップ「MAI Code 2」と安価な「MAI Code 2 Flash」を発表しました。
 → https://www.publickey1.jp/blog/26/aimai_code_2mai_code_2_flash.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-17</id><title>【クラウドダイジェスト 11/17】</title><updated>2026-11-17T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/17】
-今日の 5 件
-1. ECRが画像削除のレプリケーションに対応（AWS What's New）
-2. S3 Vectorsがハイブリッド検索に対応（AWS What's New）
-3. RedshiftがIcebergの高度な機能に対応（AWS What's New）
-4. IAM Identity CenterがVPCエンドポイント対応（AWS What's New）
-5. Hyperlight-Unikraftが登場（Publickey）
-
-──────────
-
-1. Amazon ECR now replicates image deletions across regions and accounts
-Amazon ECRが、レプリケーション先への画像削除およびタグ削除の同期をサポートしました。これにより、マルチリージョンやマルチアカウント環境において、手動での削除管理が不要になりリポジトリの整合性を自動で維持できます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/replication-deletes-amazon-ecr
-
-2. Amazon S3 Vectors now supports hybrid search combining vector and full text for more relevant search results
-Amazon S3 Vectorsが、ベクトル類似度検索と全文検索を単一のクエリで組み合わせるハイブリッド検索をサポートしました。意図と正確な用語一致の両方を捉え、RAGや検索アプリケーションにおいてより関連性の高い結果を提供します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/s3-vectors-hybrid-search/
-
-3. Amazon Redshift now supports multi-statement transactions, conflict resolution, and time travel for Apache Iceberg
-Amazon Redshiftが、Apache Icebergテーブル向けにマルチステートメントトランザクション、競合解決、タイムトラベル機能をサポートしました。データウェアハウスのセマンティクスを維持しながら、本番スケールでの柔軟なデータ処理が可能になります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/redshift-time-travel-multi-statement
-
-4. IAM Identity Center now supports VPC endpoints and network access controls
-AWS IAM Identity CenterがインターフェイスVPCエンドポイントおよびネットワークアクセス制御をサポートしました。これにより通信をプライベートに保ち、サービスへのアクセス元ネットワークを制限できるようになります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/iam-identity-center-vpc-endpoints/
-
-5. 軽量なマイクロVMでネイティブよりアプリを高速起動できる「Hyperlight-Unikraft」登場
-Linuxアプリケーションを再コンパイルせずに、Unikernelのような軽量な実行環境で仮想マシンの堅牢な隔離環境とともに実行できる技術が登場しました。ネイティブよりも高速なアプリケーション起動を実現します。
-→ https://www.publickey1.jp/blog/26/vmhyperlight-unikraft.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
