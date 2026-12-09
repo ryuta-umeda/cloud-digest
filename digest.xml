@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-08T00:00:00+09:00</updated><entry><id>digest-2026-12-08</id><title>【クラウドダイジェスト 12/8】</title><updated>2026-12-08T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/8】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-09T00:00:00+09:00</updated><entry><id>digest-2026-12-09</id><title>【クラウドダイジェスト 12/9】</title><updated>2026-12-09T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/9】
+📰 今日の 5 件
+🟠 1. Amazon S3 Tablesの容量拡大（AWS What's New）
+🟠 2. Aurora DSQLのプレビュー提供（AWS What's New）
+🟠 3. AWS Supportに新機能を追加（AWS What's New）
+🟠 4. Amazon Connectのメール抽出機能（AWS What's New）
+🔵 5. Datadogが「PG Proxy」を公開（Publickey）
+
+━━━━━━━━━━
+
+▼ 1. Amazon S3 Tablesの容量拡大
+Amazon S3 Tablesは、1テーブルバケットあたり最大10万テーブルのサポートを開始しました。 追加料金なしでデフォルト適用され、大規模なデータレイクの構築を効率化します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Aurora DSQLのプレビュー提供
+Amazon Aurora DSQLはPostgreSQL 18を含むメジャーバージョン2026.1のプレビューを開始しました。 クラスターをオンライン状態のままアップグレードできる機能が導入されています。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. AWS Supportに新機能を追加
+AWS Supportは、アカウントの検証と復旧を統合して行える「Account Resolution Center」の提供を開始しました。 ガイド付きのセルフサービスを通じて、必要な手順と進捗状況を明確に確認できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Amazon Connectのメール抽出機能
+Amazon Connect Customerは、顧客のメールや添付ファイルから主要な詳細情報を自動抽出する機能に対応しました。 問い合わせの意図や感情、言語を識別し、対応の迅速化を支援します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. Datadogが「PG Proxy」を公開
+Datadogは、PostgreSQLの大規模処理を支える機能群を統合した「PG Proxy」をオープンソースで公開しました。 コネクションプーリングやロードバランシングなどを備えています。
+🔗 元記事：https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-08</id><title>【クラウドダイジェスト 12/8】</title><updated>2026-12-08T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/8】
 📰 今日の 5 件
 🟠 1. Amazon MSK Expressのアップデート（AWS What's New）
 🟠 2. Amazon Bedrockの新コンソール登場（AWS What's New）
@@ -429,35 +467,5 @@ Amazon ElastiCache for Valkeyが分散KVキャッシュの提供を開始しま�
 5. マイクロソフト、AIによるサイバー攻撃にAIエージェントで対抗する新サービス「Microsoft Perception」提供開始
 マイクロソフトは、AIによるサイバー攻撃に対抗するためのAIエージェントを活用した新サービス「Microsoft Perception」の提供開始を発表しました。
 → https://www.publickey1.jp/blog/26/aiaimicrosoft_perception.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-18</id><title>【クラウドダイジェスト 11/18】</title><updated>2026-11-18T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/18】
-今日の 5 件
-1. Amazon EMR 8.2提供開始（AWS What's New）
-2. Graviton4搭載C8gnインスタンス（AWS What's New）
-3. ECRがグローバル認証トークンに対応（AWS What's New）
-4. OpenAI GPT-6.2がBedrockで利用可能（AWS What's New）
-5. マイクロソフトが新型AIモデルを発表（Publickey）
-
-──────────
-
-1. Amazon EMR 8.2 is now available
-Amazon EMR 8.2が提供開始され、Apache Spark 4.1.3やApache Iceberg 1.11.0などにアップグレードされました。複数クラスターからのDelta Lakeテーブルへの同時書き込みなどが可能になります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-8.2/
-
-2. Amazon EC2 C8gn instances are now available in AWS Israel (Tel Aviv) region
-AWS Graviton4プロセッサを搭載したAmazon EC2 C8gnインスタンスが、AWSイスラエル（テルアビブ）リージョンで利用可能になりました。最高600 Gbpsのネットワーク帯域幅を提供します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c8gn/
-
-3. Amazon ECR now supports global authentication tokens for private registries
-Amazon ECRがプライベートレジストリ向けのグローバル認証トークンをサポートしました。単一のトークンを同じAWSパーティション内のすべてのECRプライベートレジストリで使用できます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/global-authentication-amazon-ecr
-
-4. OpenAI GPT-6.2 Astra, and GPT-6.2 Sol are now generally available on Amazon Bedrock
-Amazon BedrockでOpenAIの「GPT-6.2 Astra」および「GPT-6.2 Sol」が一般提供開始されました。高度な推論やエージェントワークフロー、超高速モードなどを利用できます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/
-
-5. ［速報］マイクロソフト、コーディング用AIモデルとして高性能かつ低価格「MAI Code 2」「MAI Code 2 Flash」発表
-マイクロソフトは年次イベント「Microsoft Ignite 2026」において、コーディング用AIモデルのフラグシップ「MAI Code 2」と安価な「MAI Code 2 Flash」を発表しました。
-→ https://www.publickey1.jp/blog/26/aimai_code_2mai_code_2_flash.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
