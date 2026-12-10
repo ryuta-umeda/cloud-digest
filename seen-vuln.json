@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T04:08:57.847564+00:00",
+  "last_run": "2026-12-10T08:20:51.289564+00:00",
   "seen": {
     "AWS Security Bulletins:007dfd39f2506be6dbbaf22ea8e4d6fa10eedc89": "2026-11-20",
     "AWS Security Bulletins:03b8e5415a84f10f40f3c028b5672da74c360f5b": "2026-11-26",
@@ -10,6 +10,7 @@
     "AWS Security Bulletins:465c3dbae5c9b8fe3b3dae9fb6fd5bf9be0aaac4": "2026-11-18",
     "AWS Security Bulletins:471b8a55f905a6997b7ba012273a1553373dd6c9": "2026-12-09",
     "AWS Security Bulletins:54788f8c676b1547122542050a6b12ac04d037ea": "2026-11-17",
+    "AWS Security Bulletins:62bedc357987cfe52bfd7c4beb3a8bd56539119e": "2026-12-10",
     "AWS Security Bulletins:6eca7f8d234e86659ea0d8e5f4fbe56e266ee52a": "2026-12-02",
     "AWS Security Bulletins:747ba5b206817f8e55c9e3c7ceb816e1ac62a487": "2026-12-03",
     "AWS Security Bulletins:7508e4544fcccf81041fa1786a819a3a7ef0fcd0": "2026-11-23",
@@ -75,6 +76,7 @@
     "JPCERT/CC:https://www.jpcert.or.jp/at/2026/at260036.html": "2026-12-01",
     "JPCERT/CC:https://www.jpcert.or.jp/at/2026/at260037.html": "2026-12-09",
     "JPCERT/CC:https://www.jpcert.or.jp/at/2026/at260038.html": "2026-12-09",
+    "JPCERT/CC:https://www.jpcert.or.jp/at/2026/at260039.html": "2026-12-10",
     "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261118.html#1": "2026-11-18",
     "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261118.html#10": "2026-11-18",
     "JPCERT/CC:https://www.jpcert.or.jp/wr/2026/wr261118.html#11": "2026-11-18",

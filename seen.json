@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T04:08:55.117351+00:00",
+  "last_run": "2026-12-10T08:20:49.012097+00:00",
   "seen": {
     "AWS What's New:006048efc7e83812e3dfd5ee536c39f60f1b8090": "2026-11-18",
     "AWS What's New:00ba5333ab93c982dff647e9f6d17ee6c883a6e5": "2026-11-19",
@@ -142,6 +142,7 @@
     "AWS What's New:41103a102724ab982da9176567c6a550c7a4e63e": "2026-11-25",
     "AWS What's New:412dbd790a8a20a0e2516dd2f68f0e1ca4c76010": "2026-11-11",
     "AWS What's New:41f24d4ceb9cbec4d75a7a68faf2c4b09a2d8cd7": "2026-11-20",
+    "AWS What's New:42cd70203eadfde66edd589f85fa9231e7f1bb9b": "2026-12-10",
     "AWS What's New:43918637c45be14418a3f45f66758e6dfda20553": "2026-12-02",
     "AWS What's New:440cc15aab065bf46553e169522d271624b68a8f": "2026-12-02",
     "AWS What's New:441c541bddbd866147bb0258b459863ef860a297": "2026-11-30",
@@ -174,6 +175,7 @@
     "AWS What's New:4fab11841325d933b57a685d6e3094c2ecaa40c7": "2026-11-15",
     "AWS What's New:50434053494890342e760fd84417b10db3296159": "2026-11-13",
     "AWS What's New:50bc2247c97e37a4a3216ce25474445c626d0f6f": "2026-11-30",
+    "AWS What's New:51eba5034345233e5876dd27a60444531fa81c4a": "2026-12-10",
     "AWS What's New:523e763c24ced7bde8f1cab4eddb1eb45ba8f761": "2026-11-18",
     "AWS What's New:542601e8f20dc928d7c29480ad803e29c3cadc27": "2026-11-20",
     "AWS What's New:549dcebac3fb7e432db4500d5e1102cfd686731e": "2026-11-24",
@@ -248,6 +250,7 @@
     "AWS What's New:748a70f6726698d7048854827cf1517d265097ff": "2026-11-26",
     "AWS What's New:74978cbf8264dd33316adccde02037561032d1f3": "2026-12-02",
     "AWS What's New:75045e061356e99011e8afd0ccf81b32474ed4c3": "2026-11-23",
+    "AWS What's New:75fedb72742a5493364eff3ca4d780c4fadbeeba": "2026-12-10",
     "AWS What's New:765a47a7adb614804421be6562016c8aa8b73314": "2026-11-24",
     "AWS What's New:76d322e990d90df8d55eba2942eb80399574ad61": "2026-11-11",
     "AWS What's New:773429e77ddfdf8677d5931ac9ba9ecc7aabd8f2": "2026-11-19",
@@ -318,6 +321,7 @@
     "AWS What's New:9cb9d5569c3d11c945ca46f1fe475a730da7db6d": "2026-12-08",
     "AWS What's New:9cda7a449218b643ecb54e92e884a6ca88684081": "2026-11-19",
     "AWS What's New:9d4c03479481780c274b9f47d18c33227f62102c": "2026-11-23",
+    "AWS What's New:9e848a0abb37d1da4b2cd423fcbe488991d66252": "2026-12-10",
     "AWS What's New:9eeee8900eedfbcefb00091781a31a4b71ff2c72": "2026-12-03",
     "AWS What's New:a029d5c0d5218e3c90e5596d33816629f88f36c0": "2026-11-30",
     "AWS What's New:a05d2de881d535cacc1454a3313655a7727e58b3": "2026-11-23",
@@ -404,6 +408,7 @@
     "AWS What's New:ca48d2dd1dfd8e1869a0828825a2252de7d2e3b9": "2026-11-20",
     "AWS What's New:ca4ad1c516834f9abd78e4a1825f3bd0fcffcf71": "2026-12-09",
     "AWS What's New:ca814a0556063b477122138dc62eb63c2d9db7f8": "2026-11-10",
+    "AWS What's New:caa53195a00ca1596034b690a1b7e7b21bef15f0": "2026-12-10",
     "AWS What's New:cb034df9a902d85a21e42253d5f1c32b42c217cc": "2026-11-23",
     "AWS What's New:cb303bfff5ba475343806dbf0fbb88168a2b7fb5": "2026-12-02",
     "AWS What's New:cb92a308c4ab20e52573869ae3703f1449149d08": "2026-12-02",
@@ -451,6 +456,7 @@
     "AWS What's New:e36431c1eb2c41d0e27d67f47dfe60126538a8c1": "2026-11-23",
     "AWS What's New:e36ab93f7760abc0b3c56f94fbdcad03c0f89f70": "2026-12-01",
     "AWS What's New:e39d1fd2c183daa03df0d1887af8abddfd813094": "2026-12-09",
+    "AWS What's New:e3c31d04fd54f07662c91ccb15addae4f90cc902": "2026-12-10",
     "AWS What's New:e484979145977753aae6ba042b16c3fd11afe88a": "2026-12-02",
     "AWS What's New:e48741e65a55c9690e09c1012bf6ada01d70e3d0": "2026-12-03",
     "AWS What's New:e574e68611c1298671e34d0391fedbf58f930584": "2026-11-18",
@@ -462,7 +468,9 @@
     "AWS What's New:ea4dbd9f11c2096d1078d11a13a07fc0c2122e98": "2026-12-02",
     "AWS What's New:eae15b3fe26d7e4636c34566eb8b19ba2b8949c8": "2026-11-19",
     "AWS What's New:eb002b5eed3da5300a91bafed4edf21d3aaca84a": "2026-11-25",
+    "AWS What's New:eb1955d6d81e2bd568f9e092ef17259eca6fa2e0": "2026-12-10",
     "AWS What's New:eb2d6d8ec8640fc023d9b4e40e2b09e2c984facb": "2026-11-24",
+    "AWS What's New:eb8998ebd02312ada086241ac94d85acab721ef3": "2026-12-10",
     "AWS What's New:ebb8b452e844f26898a6a3040900673bad67c9e7": "2026-11-18",
     "AWS What's New:ec011ece14c08c6fa72472ffd9e6249012958e69": "2026-11-23",
     "AWS What's New:ec30bf3b97d1ad2c9d1eb7970f46290ff391085d": "2026-12-03",
@@ -566,6 +574,7 @@
     "Publickey:tag:www.publickey1.jp,2026://2.8804": "2026-12-07",
     "Publickey:tag:www.publickey1.jp,2026://2.8805": "2026-12-08",
     "Publickey:tag:www.publickey1.jp,2026://2.8806": "2026-12-08",
-    "Publickey:tag:www.publickey1.jp,2026://2.8807": "2026-12-09"
+    "Publickey:tag:www.publickey1.jp,2026://2.8807": "2026-12-09",
+    "Publickey:tag:www.publickey1.jp,2026://2.8808": "2026-12-10"
   }
 }
