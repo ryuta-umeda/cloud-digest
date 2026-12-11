@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-10T00:00:00+09:00</updated><entry><id>digest-2026-12-10</id><title>【クラウドダイジェスト 12/10】</title><updated>2026-12-10T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/10】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-11T00:00:00+09:00</updated><entry><id>digest-2026-12-11</id><title>【クラウドダイジェスト 12/11】</title><updated>2026-12-11T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/11】
+📰 今日の 1 件
+🟠 1. OpenSearchがS3構造化データの取り込みをサポート（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. OpenSearchがS3構造化データの取り込みをサポート
+Amazon OpenSearch Serviceは、S3上の構造化データに対するインテリジェントな取り込み機能に対応しました。 パイプラインを構築することなく、コンソールやAPIから簡単に検索可能な状態にできます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-10</id><title>【クラウドダイジェスト 12/10】</title><updated>2026-12-10T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/10】
 📰 今日の 5 件
 🟠 1. AWS Quickの音声会話機能（プレビュー）（AWS What's New）
 🟠 2. Redshiftの権限設定を簡易化（AWS What's New）
@@ -445,35 +455,5 @@ AWS Graviton5プロセッサを搭載した低価格のバースト可能EC2 T9g
 5. AWS Backup now supports incremental backups for Amazon DynamoDB
 AWS BackupによるAmazon DynamoDBテーブルの増分バックアップが可能になりました。 初回以降は変更されたデータのみを保存することで、ストレージ容量を抑えつつ頻繁なバックアップを実現します。
 → https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-incremental-backups-dynamodb/
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-20</id><title>【クラウドダイジェスト 11/20】</title><updated>2026-11-20T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/20】
-今日の 5 件
-1. AWS MarketplaceがAIエージェント決済に対応（AWS What's New）
-2. Amazon CognitoがCIMDをサポート（AWS What's New）
-3. Aurora DSQLが書き込みスループットを向上（AWS What's New）
-4. Amazon ConnectがAI解決ソリューションを提供（AWS What's New）
-5. マイクロソフトがDatabase Hubをリリース（Publickey）
-
-──────────
-
-1. AWS Marketplace now supports agentic payments with AgentCore
-x402プロトコルを用いたAIエージェントによる商品購入と従量課金決済をAWS Marketplaceがサポート開始しました。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/
-
-2. Amazon Cognito now supports client ID metadata documents
-OAuthクライアントIDメタデータドキュメントに対応し、AIエージェントなどが事前登録なしでユーザー認証を行えるようになりました。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-client-id-metadata-documents/
-
-3. Amazon Aurora DSQL now delivers up to 50% higher write throughput
-ストレージ層のアップグレードにより、トランザクションワークロードの書き込みスループットが最大50%向上しました。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-dsql-higher-write-throughput/
-
-4. Amazon Connect launches Resolutions, an agentic solution for high-volume operational work
-返金や紛争調査などの定型業務をAIと決定論的ワークフローでエンドツーエンドに処理する機能の一般提供が開始されました。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-resolutions/
-
-5. マイクロソフト、クラウドやオンプレミスのデータベースを一元管理する「Database Hub」正式リリース。AIエージェントによる運用監視の自動化も
-クラウドやオンプレミスのデータベースを一元管理し、AIエージェントによる運用監視の自動化を提供するサービスが発表されました。
-→ https://www.publickey1.jp/blog/26/database_hubai.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>

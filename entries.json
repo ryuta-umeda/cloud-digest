@@ -1,5 +1,11 @@
 [
   {
+    "id": "digest-2026-12-11",
+    "title": "【クラウドダイジェスト 12/11】",
+    "published": "2026-12-11T00:00:00+09:00",
+    "body": "【クラウドダイジェスト 12/11】\n📰 今日の 1 件\n🟠 1. OpenSearchがS3構造化データの取り込みをサポート（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. OpenSearchがS3構造化データの取り込みをサポート\nAmazon OpenSearch Serviceは、S3上の構造化データに対するインテリジェントな取り込み機能に対応しました。 パイプラインを構築することなく、コンソールやAPIから簡単に検索可能な状態にできます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "digest-2026-12-10",
     "title": "【クラウドダイジェスト 12/10】",
     "published": "2026-12-10T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウドダイジェスト 11/23】",
     "published": "2026-11-23T00:00:00+09:00",
     "body": "【クラウドダイジェスト 11/23】\n今日の 5 件\n1. CloudWatch OmniがAzureに対応（AWS What's New）\n2. S3の読み取りリクエスト速度が向上（AWS What's New）\n3. RDS for Oracleでプライマリエンドポイント提供（AWS What's New）\n4. Graviton5搭載のEC2 T9gインスタンス（AWS What's New）\n5. AWS BackupがDynamoDBの増分バックアップに対応（AWS What's New）\n\n──────────\n\n1. Amazon CloudWatch Omni now supports Microsoft Azure platform logs, metrics and traces\nAmazon CloudWatch OmniがAzureのプラットフォームログ、メトリクス、トレースの収集に対応しました。 AWSとAzureの環境を別々のツールを使わずに一元管理できるようになります。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-microsoft-azure\n\n2. Amazon S3 increases the read request rate for general purpose buckets by up to 2x\n汎用バケットのGET/HEADリクエストの処理能力が従来の2倍に引き上げられました。 機械学習やデータ分析などの読み取り集約型ワークロードでデータをより高速に取得可能です。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-increases-read-request-rate/\n\n3. Amazon RDS for Oracle now supports Primary Endpoint\nレプリカ構成で現在のプライマリDBインスタンスを指すDNS名「プライマリエンドポイント」が提供されます。 フェイルオーバー時もアプリケーションの接続文字列を変更する必要がなくなります。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-primary-endpoint-v2/\n\n4. Introducing Amazon EC2 T9g instances based on Graviton5\nAWS Graviton5プロセッサを搭載した低価格のバースト可能EC2 T9gインスタンスが一般提供開始されました。 前世代のT4gインスタンスと比較して最大45%優れた価格性能比を提供します。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-t9g-instances-ga/\n\n5. AWS Backup now supports incremental backups for Amazon DynamoDB\nAWS BackupによるAmazon DynamoDBテーブルの増分バックアップが可能になりました。 初回以降は変更されたデータのみを保存することで、ストレージ容量を抑えつつ頻繁なバックアップを実現します。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-incremental-backups-dynamodb/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "digest-2026-11-20",
-    "title": "【クラウドダイジェスト 11/20】",
-    "published": "2026-11-20T00:00:00+09:00",
-    "body": "【クラウドダイジェスト 11/20】\n今日の 5 件\n1. AWS MarketplaceがAIエージェント決済に対応（AWS What's New）\n2. Amazon CognitoがCIMDをサポート（AWS What's New）\n3. Aurora DSQLが書き込みスループットを向上（AWS What's New）\n4. Amazon ConnectがAI解決ソリューションを提供（AWS What's New）\n5. マイクロソフトがDatabase Hubをリリース（Publickey）\n\n──────────\n\n1. AWS Marketplace now supports agentic payments with AgentCore\nx402プロトコルを用いたAIエージェントによる商品購入と従量課金決済をAWS Marketplaceがサポート開始しました。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/\n\n2. Amazon Cognito now supports client ID metadata documents\nOAuthクライアントIDメタデータドキュメントに対応し、AIエージェントなどが事前登録なしでユーザー認証を行えるようになりました。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-client-id-metadata-documents/\n\n3. Amazon Aurora DSQL now delivers up to 50% higher write throughput\nストレージ層のアップグレードにより、トランザクションワークロードの書き込みスループットが最大50%向上しました。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-dsql-higher-write-throughput/\n\n4. Amazon Connect launches Resolutions, an agentic solution for high-volume operational work\n返金や紛争調査などの定型業務をAIと決定論的ワークフローでエンドツーエンドに処理する機能の一般提供が開始されました。\n→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-resolutions/\n\n5. マイクロソフト、クラウドやオンプレミスのデータベースを一元管理する「Database Hub」正式リリース。AIエージェントによる運用監視の自動化も\nクラウドやオンプレミスのデータベースを一元管理し、AIエージェントによる運用監視の自動化を提供するサービスが発表されました。\n→ https://www.publickey1.jp/blog/26/database_hubai.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]
