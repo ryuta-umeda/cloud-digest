@@ -1,5 +1,11 @@
 [
   {
+    "id": "vuln-2026-12-14",
+    "title": "【クラウド脆弱性ダイジェスト 12/14】",
+    "published": "2026-12-14T00:00:00+09:00",
+    "body": "【クラウド脆弱性ダイジェスト 12/14】\n📰 今日の 4 件\n🔴 1. Microsoft製脆弱性への対応（AWS Security Bulletins）\n🔴 2. s2n-quicのDoS脆弱性（AWS Security Bulletins）\n🔴 3. s2n-quicのリソース枯渇（AWS Security Bulletins）\n🟢 4. GKEの特権昇格の脆弱性（Google Cloud Security Bulletins）\n\n━━━━━━━━━━\n\n▼ 1. Microsoft製脆弱性への対応\nWindows ServerのIISやASP.NETホストに影響するリモートコード実行などの脆弱性が報告されています。Microsoftが特定したCVE-2026-142748などが含まれています。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. s2n-quicのDoS脆弱性\nFIPS TLSプロバイダー機能有効時のs2n-quicにおいて、リモートの認証されていないピアにより全QUIC接続が切断され新規受付が停止する可能性があります。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. s2n-quicのリソース枯渇\ns2n-quicのフレーム再構成処理に脆弱性があり、細工されたQUICフレームによりメモリとCPUが枯渇して全接続がサービス拒否状態になるおそれがあります。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. GKEの特権昇格の脆弱性\nGoogle Kubernetes Engineにおける特権昇格の脆弱性であり、制限された権限を持つプリンシパルが同一プロジェクト内のより上位のIAMサービスアカウントの権限を取得可能です。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-097\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "vuln-2026-12-11",
     "title": "【クラウド脆弱性ダイジェスト 12/11】",
     "published": "2026-12-11T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウド脆弱性ダイジェスト 11/20】",
     "published": "2026-11-20T00:00:00+09:00",
     "body": "【クラウド脆弱性ダイジェスト 11/20】\n今日の 8 件\n1. OpenJDKのメモリ書き込み問題（AWS Security Bulletins）\n2. PHPの複数セキュリティ修正（AWS Security Bulletins）\n3. PHP用S3クライアントの脆弱性（AWS Security Bulletins）\n4. nginxのHTTP/2実装に関する問題（AWS Security Bulletins）\n5. Rubyの正規表現と文字列変換の修正（AWS Security Bulletins）\n6. VMware製品の脆弱性について（Google Cloud Security Bulletins）\n7. vCenter等の重大な脆弱性（Google Cloud Security Bulletins）\n8. Google Cloudのパストラバーサル（Google Cloud Security Bulletins）\n\n──────────\n\n1. CVE-2026-114938 - OpenJDK Base64 Decoder Intrinsic Out-of-Bounds Write Issue\nx86-64プロセッサのAVX-512 VBMIをサポートする環境のOpenJDK 17.0.6以降のBase64デコーダーでメモリ問題が確認されています。修正版は11月2026 OpenJDKアップデートで提供されており、AWSは対応を進めています。\n→ https://aws.amazon.com/security/security-bulletins/rss/2026-189-aws/\n\n2. PHP Foundation Security Releases – November 19, 2026\nPHP Foundationが公開したセキュリティリリースにより、PHP 8.2、8.3、8.4、8.5の各バージョンで17件の問題が修正されました。PHPエンジンや複数拡張機能などが影響を受けます。\n→ https://aws.amazon.com/security/security-bulletins/rss/2026-190-aws/\n\n3. CVE-2026-132607 - GCM authentication tag length downgrade in Amazon S3 Encryption Client for PHP\nAWS SDK for PHPのAmazon S3 Encryption Clientにおいて、AES-GCM認証タグの長さを検証しない問題が確認されました。細工された暗号文により任意の平文へ復号される可能性があります。\n→ https://aws.amazon.com/security/security-bulletins/rss/2026-191-aws/\n\n4. Issue with nginx HTTP/2 Implementation\nnginxのHTTP/2実装における複数の脆弱性に対処するため、バージョン1.30.7および1.31.9が公開されました。AWSでは最新版へのアップグレード推奨と世界中での緩和策適用が行われています。\n→ https://aws.amazon.com/security/security-bulletins/rss/2026-192-aws/\n\n5. CVE-2026-132825 and related issues – Ruby regular expression engine and string case conversion\nCRubyの正規表現エンジンおよび文字列の大文字小文字変換における7件の問題に対する修正が公開されました。一部の設定ではリモートコード実行につながるおそれがあります。\n→ https://aws.amazon.com/security/security-bulletins/rss/2026-193-aws/\n\n6. GCP-2026-086\nVMwareセキュリティアドバイザリに基づき、VMware Aria OperationsおよびVMware Cloud Foundationでの脆弱性が確認されました。Broadcomから修正パッチが提供される予定です。\n→ https://docs.cloud.google.com/support/bulletins/index#gcp-2026-086\n\n7. GCP-2026-085\nVMware vCenterおよびVMware Cloud Foundationにおいて、深刻度クリティカルの脆弱性が特定されました。報告された脆弱性に対する既知の回避策はありません。\n→ https://docs.cloud.google.com/support/bulletins/index#gcp-2026-085\n\n8. GCP-2026-084\nDataform、BigQuery Studio、Colab Enterpriseでパストラバーサル脆弱性が発見されました。テナントリポジトリ間でプライベートファイルの読取や任意ファイルの作成が可能になる問題でしたが、既に修正済みです。\n→ https://docs.cloud.google.com/support/bulletins/index#gcp-2026-084\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "vuln-2026-11-19",
-    "title": "【クラウド脆弱性ダイジェスト 11/19】",
-    "published": "2026-11-19T00:00:00+09:00",
-    "body": "【クラウド脆弱性ダイジェスト 11/19】\n今日の 1 件\n1. AutoGluonのパストラバーサル脆弱性（AWS Security Bulletins）\n\n──────────\n\n1. CVE-2026-130638 - Path traversal in the object detection dataset preparation tool in AutoGluon MultiModal\nAutoGluon MultiModalの物体検出データセット準備ツールにおいて、相対パスパストラバーサルの脆弱性が確認されました。細工されたデータセットにより、攻撃者が任意のファイルを書き込める可能性があります。\n→ https://aws.amazon.com/security/security-bulletins/rss/2026-188-aws/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]

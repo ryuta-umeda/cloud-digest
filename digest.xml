@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-11T00:00:00+09:00</updated><entry><id>digest-2026-12-11</id><title>【クラウドダイジェスト 12/11】</title><updated>2026-12-11T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/11】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-14T00:00:00+09:00</updated><entry><id>digest-2026-12-14</id><title>【クラウドダイジェスト 12/14】</title><updated>2026-12-14T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/14】
+📰 今日の 5 件
+🟠 1. Amazon BedrockでOpenAI GPT-6.3 Astraが利用可能（AWS What's New）
+🟠 2. Amazon Aurora DSQLがCloudFormationに対応（AWS What's New）
+🟠 3. RDS SQL ServerとOracleがクロスリージョンバックアップに対応（AWS What's New）
+🟠 4. Amazon S3 Vectorsがサーバーアクセスログをサポート（AWS What's New）
+🔵 5. HashiCorpのシステムで不正アクセス検知（Publickey）
+
+━━━━━━━━━━
+
+▼ 1. Amazon BedrockでOpenAI GPT-6.3 Astraが利用可能
+複雑なコーディングや視覚デザイン、専門的な業務に対応するフラグシップモデル「OpenAI GPT-6.3 Astra」がAmazon Bedrockで一般提供を開始しました。文脈の保持能力や処理速度が向上しており、多様なプロフェッショナル向けワークフローをサポートします。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Amazon Aurora DSQLがCloudFormationに対応
+Amazon Aurora DSQLが変更データキャプチャ（CDC）ストリームのAWS CloudFormationに対応しました。新しいリソースを使用して、クラスターやKinesisターゲットと同じスタック内でCDCストリームをコードとして管理できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. RDS SQL ServerとOracleがクロスリージョンバックアップに対応
+Amazon RDS for SQL ServerおよびOracleにおいて、追加のストレージボリュームを使用するDBインスタンスのクロスリージョン自動バックアップがサポートされました。災害復旧対策の選択肢として活用可能です。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Amazon S3 Vectorsがサーバーアクセスログをサポート
+Amazon S3 Vectorsがサーバーアクセスログ機能に対応し、ベクターバケットやインデックスへのリクエスト詳細な記録が可能になりました。セキュリティ監査やコスト配分などに活用でき、ログ配信自体は追加料金なしで利用できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. HashiCorpのシステムで不正アクセス検知
+HashiCorp社内の開発システムにおいて悪意ある活動が発見されたことが発表されました。ユーザーに対しては念のため設定や監視の強化を行うよう注意喚起がなされています。
+🔗 元記事：https://www.publickey1.jp/blog/26/hashicorp_1.html
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-11</id><title>【クラウドダイジェスト 12/11】</title><updated>2026-12-11T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/11】
 📰 今日の 1 件
 🟠 1. OpenSearchがS3構造化データの取り込みをサポート（AWS What's New）
 
@@ -425,35 +463,5 @@ AWS Systems Manager Automationは、Microsoft Azure、Google Cloud、AWSのリ�
 5. Amazon EC2 Capacity Blocks for ML now supports search across multiple instance types and AWS Regions
 Amazon EC2 Capacity Blocks for MLは、複数のインスタンスタイプやAWSリージョンを一度に横断して検索できるようになりました。MLワークロードに必要な容量の発見と予約が容易になります。
 → https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-capacity-blocks-ml-flex-search/
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-23</id><title>【クラウドダイジェスト 11/23】</title><updated>2026-11-23T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/23】
-今日の 5 件
-1. CloudWatch OmniがAzureに対応（AWS What's New）
-2. S3の読み取りリクエスト速度が向上（AWS What's New）
-3. RDS for Oracleでプライマリエンドポイント提供（AWS What's New）
-4. Graviton5搭載のEC2 T9gインスタンス（AWS What's New）
-5. AWS BackupがDynamoDBの増分バックアップに対応（AWS What's New）
-
-──────────
-
-1. Amazon CloudWatch Omni now supports Microsoft Azure platform logs, metrics and traces
-Amazon CloudWatch OmniがAzureのプラットフォームログ、メトリクス、トレースの収集に対応しました。 AWSとAzureの環境を別々のツールを使わずに一元管理できるようになります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-microsoft-azure
-
-2. Amazon S3 increases the read request rate for general purpose buckets by up to 2x
-汎用バケットのGET/HEADリクエストの処理能力が従来の2倍に引き上げられました。 機械学習やデータ分析などの読み取り集約型ワークロードでデータをより高速に取得可能です。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-increases-read-request-rate/
-
-3. Amazon RDS for Oracle now supports Primary Endpoint
-レプリカ構成で現在のプライマリDBインスタンスを指すDNS名「プライマリエンドポイント」が提供されます。 フェイルオーバー時もアプリケーションの接続文字列を変更する必要がなくなります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-primary-endpoint-v2/
-
-4. Introducing Amazon EC2 T9g instances based on Graviton5
-AWS Graviton5プロセッサを搭載した低価格のバースト可能EC2 T9gインスタンスが一般提供開始されました。 前世代のT4gインスタンスと比較して最大45%優れた価格性能比を提供します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-t9g-instances-ga/
-
-5. AWS Backup now supports incremental backups for Amazon DynamoDB
-AWS BackupによるAmazon DynamoDBテーブルの増分バックアップが可能になりました。 初回以降は変更されたデータのみを保存することで、ストレージ容量を抑えつつ頻繁なバックアップを実現します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-incremental-backups-dynamodb/
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>

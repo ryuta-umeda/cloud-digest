@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-11T00:00:00+09:00</updated><entry><id>vuln-2026-12-11</id><title>【クラウド脆弱性ダイジェスト 12/11】</title><updated>2026-12-11T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/11】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-14T00:00:00+09:00</updated><entry><id>vuln-2026-12-14</id><title>【クラウド脆弱性ダイジェスト 12/14】</title><updated>2026-12-14T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/14】
+📰 今日の 4 件
+🔴 1. Microsoft製脆弱性への対応（AWS Security Bulletins）
+🔴 2. s2n-quicのDoS脆弱性（AWS Security Bulletins）
+🔴 3. s2n-quicのリソース枯渇（AWS Security Bulletins）
+🟢 4. GKEの特権昇格の脆弱性（Google Cloud Security Bulletins）
+
+━━━━━━━━━━
+
+▼ 1. Microsoft製脆弱性への対応
+Windows ServerのIISやASP.NETホストに影響するリモートコード実行などの脆弱性が報告されています。Microsoftが特定したCVE-2026-142748などが含まれています。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. s2n-quicのDoS脆弱性
+FIPS TLSプロバイダー機能有効時のs2n-quicにおいて、リモートの認証されていないピアにより全QUIC接続が切断され新規受付が停止する可能性があります。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. s2n-quicのリソース枯渇
+s2n-quicのフレーム再構成処理に脆弱性があり、細工されたQUICフレームによりメモリとCPUが枯渇して全接続がサービス拒否状態になるおそれがあります。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. GKEの特権昇格の脆弱性
+Google Kubernetes Engineにおける特権昇格の脆弱性であり、制限された権限を持つプリンシパルが同一プロジェクト内のより上位のIAMサービスアカウントの権限を取得可能です。
+🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-097
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-12-11</id><title>【クラウド脆弱性ダイジェスト 12/11】</title><updated>2026-12-11T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/11】
 📰 今日の 1 件
 🟢 1. Kubernetesの脆弱性と権限昇格（Google Cloud Security Bulletins）
 
@@ -372,15 +403,5 @@ VMware vCenterおよびVMware Cloud Foundationにおいて、深刻度クリテ�
 8. GCP-2026-084
 Dataform、BigQuery Studio、Colab Enterpriseでパストラバーサル脆弱性が発見されました。テナントリポジトリ間でプライベートファイルの読取や任意ファイルの作成が可能になる問題でしたが、既に修正済みです。
 → https://docs.cloud.google.com/support/bulletins/index#gcp-2026-084
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-11-19</id><title>【クラウド脆弱性ダイジェスト 11/19】</title><updated>2026-11-19T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 11/19】
-今日の 1 件
-1. AutoGluonのパストラバーサル脆弱性（AWS Security Bulletins）
-
-──────────
-
-1. CVE-2026-130638 - Path traversal in the object detection dataset preparation tool in AutoGluon MultiModal
-AutoGluon MultiModalの物体検出データセット準備ツールにおいて、相対パスパストラバーサルの脆弱性が確認されました。細工されたデータセットにより、攻撃者が任意のファイルを書き込める可能性があります。
-→ https://aws.amazon.com/security/security-bulletins/rss/2026-188-aws/
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
