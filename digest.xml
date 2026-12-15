@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-14T00:00:00+09:00</updated><entry><id>digest-2026-12-14</id><title>【クラウドダイジェスト 12/14】</title><updated>2026-12-14T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/14】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-15T00:00:00+09:00</updated><entry><id>digest-2026-12-15</id><title>【クラウドダイジェスト 12/15】</title><updated>2026-12-15T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/15】
+📰 今日の 5 件
+🟠 1. Flinkのダウンタイム削減（AWS What's New）
+🟠 2. トランジットゲートウェイのPBR（AWS What's New）
+🟠 3. DynamoDBのテーブル変換（AWS What's New）
+🟠 4. CodeBuildのMicroVM（AWS What's New）
+🟠 5. S3 Expressの提供地域拡大（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. Flinkのダウンタイム削減
+Amazon Managed Service for Apache Flinkのアップデートにより、アプデやスケーリング時のダウンタイムが70%以上削減されました。ブルー/グリーンデプロイメントの採用により、下流システムへの処理遅延も軽減されます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. トランジットゲートウェイのPBR
+AWS Transit Gatewayがポリシーベースルーティングに対応しました。宛先IPだけでなく、送信元IPやポートなどの属性を組み合わせてトラフィックの転送を制御できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. DynamoDBのテーブル変換
+既存の単一リージョンテーブルを、データを維持したままマルチリージョン強整合性を持つグローバルテーブルへ変換できるようになりました。移行パイプラインの構築が不要になります。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. CodeBuildのMicroVM
+AWS CodeBuildでLambda MicroVMを利用したビルドとテストが可能になりました。高速な起動時間や最大8時間のタイムアウト、高い分離性を提供します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. S3 Expressの提供地域拡大
+Amazon S3 Express One Zoneストレージクラスが、大阪やミラノなど新たに6つのAWSリージョンで利用可能になりました。ミリ秒未満のデータアクセスを実現します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-14</id><title>【クラウドダイジェスト 12/14】</title><updated>2026-12-14T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/14】
 📰 今日の 5 件
 🟠 1. Amazon BedrockでOpenAI GPT-6.3 Astraが利用可能（AWS What's New）
 🟠 2. Amazon Aurora DSQLがCloudFormationに対応（AWS What's New）
@@ -433,35 +471,5 @@ Amazon SageMaker HyperPodは、Slurmオーケストレーションクラスタ�
 5. AWS、DynamoDB互換データベースをローカルマシンで構築可能にするオープンソース「ExtendDB」がバージョン1.0に到達
 AWSは、Amazon DynamoDB互換のオープンソースデータベース「ExtendDB」のバージョン1.0を発表しました。WindowsやLinuxなどのローカルマシン上で構築が可能になります。
 → https://www.publickey1.jp/blog/26/awsdynamodbextenddb10.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-24</id><title>【クラウドダイジェスト 11/24】</title><updated>2026-11-24T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/24】
-今日の 5 件
-1. AWS WAFの料金体系が変更（AWS What's New）
-2. Aurora Serverlessが拡張（AWS What's New）
-3. AWS Systems Managerの機能拡張（AWS What's New）
-4. PostgreSQL 19がリリース（Publickey）
-5. ML向け容量ブロックの検索機能（AWS What's New）
-
-──────────
-
-1. AWS WAF introduces simplified pricing
-AWS WAFは、設定方法ではなく保護対象に基づくシンプルな料金体系の提供を開始しました。保護するリソース、検査するトラフィック、適用する保護レベルの3つの次元で料金が決まります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/aws-waf-introduces-simplified-pricing/
-
-2. Amazon Aurora serverless for MySQL now supports up to 384 ACUs
-Amazon Aurora serverless for MySQLは、最大384 Aurora Capacity Units（ACU）のデータベース容量をサポート開始しました。単一のデータベースで最大768 GiBのメモリまでスケーリング可能です。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-serverless-mysql-supports-384-acu/
-
-3. AWS Systems Manager Automation now automates operational tasks in Azure and Google Cloud
-AWS Systems Manager Automationは、Microsoft Azure、Google Cloud、AWSのリソースにまたがる運用タスクの自動化に対応しました。カスタムワークフローを作成し、マルチクラウドで一元的に実行できます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-multicloud-automation/
-
-4. PostgreSQL 19正式リリース。ノンブロッキングなREPACKやI/Oワーカーのオートスケールなど新機能
-オープンソースのリレーショナルデータベース「PostgreSQL」の最新版となる「PostgreSQL 19」正式版がリリースされました。ノンブロッキングなREPACKやI/Oワーカーのオートスケールなどの新機能が搭載されています。
-→ https://www.publickey1.jp/blog/26/postgresql_19repackio.html
-
-5. Amazon EC2 Capacity Blocks for ML now supports search across multiple instance types and AWS Regions
-Amazon EC2 Capacity Blocks for MLは、複数のインスタンスタイプやAWSリージョンを一度に横断して検索できるようになりました。MLワークロードに必要な容量の発見と予約が容易になります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-capacity-blocks-ml-flex-search/
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>

@@ -1,15 +1,17 @@
 {
-  "last_run": "2026-12-14T08:37:48.341856+00:00",
+  "last_run": "2026-12-15T14:42:25.034252+00:00",
   "seen": {
     "AWS Security Bulletins:007dfd39f2506be6dbbaf22ea8e4d6fa10eedc89": "2026-11-20",
     "AWS Security Bulletins:03b8e5415a84f10f40f3c028b5672da74c360f5b": "2026-11-26",
     "AWS Security Bulletins:0bada62e5376e7ff04ad2589232c726edc9d9ec3": "2026-11-24",
+    "AWS Security Bulletins:1e8597b7802980ed894dd812925da49e9ed30133": "2026-12-15",
     "AWS Security Bulletins:24fde24e1c343ffce5617fb9bccf5941e64f535b": "2026-11-19",
     "AWS Security Bulletins:301f9fb3aad7770755b621802a7ed8afd52f016f": "2026-12-01",
     "AWS Security Bulletins:30e7f0996303be5c9708cf4dea67bd74b30915c3": "2026-12-02",
     "AWS Security Bulletins:3d78b0e36d08266270b4a2c36a0931843f9bfe04": "2026-12-14",
     "AWS Security Bulletins:3feda3473804f04743f3e3d721ff77b2a66534d7": "2026-12-14",
     "AWS Security Bulletins:465c3dbae5c9b8fe3b3dae9fb6fd5bf9be0aaac4": "2026-11-18",
+    "AWS Security Bulletins:46ecf33a4667ae5fccb8c8aec55cea52eb3f445d": "2026-12-15",
     "AWS Security Bulletins:471b8a55f905a6997b7ba012273a1553373dd6c9": "2026-12-09",
     "AWS Security Bulletins:54788f8c676b1547122542050a6b12ac04d037ea": "2026-11-17",
     "AWS Security Bulletins:62bedc357987cfe52bfd7c4beb3a8bd56539119e": "2026-12-10",
