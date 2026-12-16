@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-15T00:00:00+09:00</updated><entry><id>digest-2026-12-15</id><title>【クラウドダイジェスト 12/15】</title><updated>2026-12-15T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/15】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-16T00:00:00+09:00</updated><entry><id>digest-2026-12-16</id><title>【クラウドダイジェスト 12/16】</title><updated>2026-12-16T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/16】
+📰 今日の 5 件
+🟠 1. VPC Flow LogsがTransit Gatewayに対応（AWS What's New）
+🟠 2. EKSがEventBridgeに対応（AWS What's New）
+🟠 3. コストデータの早期配信オプション（AWS What's New）
+🟠 4. RDSがイスタンブールとハノイのLocal Zonesに対応（AWS What's New）
+🟠 5. HealthOmicsがS3のRequester Paysに対応（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. VPC Flow LogsがTransit Gatewayに対応
+Amazon VPC Flow Logsに4つの新フィールドが追加され、1:1 NATやポリシーベースルーティング、ファイアウォールコンテキストの可視化が可能になりました。これにより、Transit Gatewayネットワークの運用やトラブルシューティングが容易になります。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. EKSがEventBridgeに対応
+Amazon EKSは、クラスターの作成や更新、削除、プラットフォームバージョンの変更などのイベントをAmazon EventBridgeに発行できるようになりました。これにより、APIをポーリングすることなくクラスターの変更を監視し、自動対応が可能になります。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. コストデータの早期配信オプション
+AWS Billing and Cost Managementに「プライオリティ・タイムリネス」オプションが追加され、コストと利用状況データをより早く受け取れるようになりました。これにより、予期せぬ支出を早期に発見し、コストの急増を防ぐことができます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. RDSがイスタンブールとハノイのLocal Zonesに対応
+Amazon RDSがイスタンブールおよびハノイのAWS Local Zonesで利用可能になりました。これにより、エンドユーザーの近くでマネージドデータベースを実行し、データレジデンシー要件を満たすことが可能になります。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. HealthOmicsがS3のRequester Paysに対応
+AWS HealthOmicsは、Requester Pays構成を使用したAmazon S3バケットからの実行入力をサポートしました。これにより、共有されている大規模なゲノムデータセットを自分のバケットにコピーする必要がなくなります。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-15</id><title>【クラウドダイジェスト 12/15】</title><updated>2026-12-15T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/15】
 📰 今日の 5 件
 🟠 1. Flinkのダウンタイム削減（AWS What's New）
 🟠 2. トランジットゲートウェイのPBR（AWS What's New）
@@ -441,35 +479,5 @@ CloudWatch OmniのアラートからPagerDutyのインシデントを自動作�
 5. MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供
 AIエージェントと外部ツールを接続するMCPのβ版新機能として、ツールとの接続だけでなく使い方のスキルも提供可能になりました。
 → https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-25</id><title>【クラウドダイジェスト 11/25】</title><updated>2026-11-25T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/25】
-今日の 5 件
-1. CloudFormationが206の新リソースタイプに対応（AWS What's New）
-2. RDS for SQL Serverの制限緩和（AWS What's New）
-3. Amazon API GatewayにAPI Portal発表（AWS What's New）
-4. SageMaker HyperPodのハング検出（AWS What's New）
-5. DynamoDB互換ExtendDB v1.0（Publickey）
-
-──────────
-
-1. AWS CloudFormation makes resource coverage comprehensive with 206 new types
-AWS CloudFormationが88サービスにおける206の追加リソースタイプをサポートしました。AI駆動の内部フレームワークを活用し、インフラストラクチャ管理ワークフローの標準化を支援します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/
-
-2. Amazon RDS for SQL Server now supports up to 500 databases per instance
-Amazon RDS for SQL Serverが1インスタンスあたり最大500データベースのサポートを開始しました。マルチテナントアプリケーションなどでデータベースの集約と管理の簡素化が可能になります。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-500-databases-per-instance
-
-3. Amazon API Gateway announces API Portal
-Amazon API Gatewayは、組織内のAPIやAIエンドポイントを検出、ガバナンス、ドキュメント化する新機能「API Portal」を発表しました。トラフィックログ等から継続的にインベントリを構築します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/
-
-4. Amazon SageMaker HyperPod now detects and recovers hung training jobs on Slurm clusters
-Amazon SageMaker HyperPodは、Slurmオーケストレーションクラスターにおけるハングアップしたトレーニングジョブの検出とキューへの復帰をサポートしました。リソースの効率的な利用を助けます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-slurm-hung-jobs/
-
-5. AWS、DynamoDB互換データベースをローカルマシンで構築可能にするオープンソース「ExtendDB」がバージョン1.0に到達
-AWSは、Amazon DynamoDB互換のオープンソースデータベース「ExtendDB」のバージョン1.0を発表しました。WindowsやLinuxなどのローカルマシン上で構築が可能になります。
-→ https://www.publickey1.jp/blog/26/awsdynamodbextenddb10.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
