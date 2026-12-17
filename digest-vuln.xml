@@ -1,5 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-17T00:00:00+09:00</updated><entry><id>vuln-2026-12-17</id><title>【クラウド脆弱性ダイジェスト 12/17】</title><updated>2026-12-17T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/17】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-18T00:00:00+09:00</updated><entry><id>vuln-2026-12-18</id><title>【クラウド脆弱性ダイジェスト 12/18】</title><updated>2026-12-18T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/18】
+📰 今日の 8 件
+🔴 1. RDS for Oracleの修正パッチ（AWS Security Bulletins）
+🔴 2. AWS CDKのコマンドインジェクション（AWS Security Bulletins）
+🔴 3. SageMaker SDKのS3バケット検証不備（AWS Security Bulletins）
+🔴 4. Loom for AWSの複数脆弱性（AWS Security Bulletins）
+🔴 5. PHPのセキュリティリリース公開（AWS Security Bulletins）
+🟣 6. Entra IDの特権昇格の脆弱性（MSRC (Azure)）
+🟣 7. Azure AI Foundryの情報漏洩（MSRC (Azure)）
+🟣 8. Azure Synapseのクロスサイトスクリプティング（MSRC (Azure)）
+
+━━━━━━━━━━
+
+▼ 1. RDS for Oracleの修正パッチ
+Amazon RDS for OracleにおけるOracleの2026年12月セキュリティパッチ適用に関する情報です。3件の脆弱性に対処しており、利用可能なエンジンバージョンへのアップグレードが案内されています。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. AWS CDKのコマンドインジェクション
+AWS CDKのGoおよびPython Lambda関数バンドリング機能において、OSコマンドインジェクションの脆弱性が確認されました。影響を受けるバージョンでは任意のコマンドが実行される可能性があります。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. SageMaker SDKのS3バケット検証不備
+SageMaker Python SDKのトレーニング等のワークフローにおいて、デフォルトのS3バケット名が予測可能であり所有権の検証が行われませんでした。リモートの攻撃者がバケットを先取りするおそれがあります。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Loom for AWSの複数脆弱性
+Loom for AWSにおいて、アクセス制御、リソースグループの隔離、認証情報の処理、OAuthサインインフローに関する5つの問題が確認されています。バージョン1.10.6以降でこれらの問題が解消されます。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. PHPのセキュリティリリース公開
+PHP Foundationによるセキュリティリリースにおいて、複数のPHPブランチに存在する15件の脆弱性が修正されました。利用中のPHPブランチにおける最新のパッチ適用済みバージョンへの更新が挙げられています。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 6. Entra IDの特権昇格の脆弱性
+Microsoft Entra IDにおけるセキュリティ判断時の信頼できない入力への依存により、認証された攻撃者がネットワーク経由で特権を昇格させることが可能になる脆弱性です。
+🔗 元記事：https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 7. Azure AI Foundryの情報漏洩
+Azure AI Foundryにおける認可の欠落に起因し、認証されていない攻撃者がネットワーク経由で情報を取得できる情報漏洩の脆弱性が存在します。
+🔗 元記事：https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 8. Azure Synapseのクロスサイトスクリプティング
+Azure Synapseにおいて、ウェブページ生成時の入力値の無効化処理が不適切であるため、クロスサイトスクリプティングを介したなりすましが行われる脆弱性が含まれています。
+🔗 元記事：https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-12-17</id><title>【クラウド脆弱性ダイジェスト 12/17】</title><updated>2026-12-17T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/17】
 📰 今日の 4 件
 🔴 1. Kiro CLIの承認リスト不備（AWS Security Bulletins）
 🔴 2. OpenSearchのセキュリティバイパス（AWS Security Bulletins）
@@ -364,30 +423,5 @@ nginxにおいてCVE-2026-123007をはじめとする複数の脆弱性が報告
 8. Weekly Report: 認証を有効にしていないNode-REDに悪意ある制御フローが登録される問題（CVE-2026-58115）について
 認証を有効にしていないNode-REDに悪意ある制御フローが登録される問題（CVE-2026-58115）について報告されています。JPCERT/CCのレポートにて注意喚起されています。
 → https://www.jpcert.or.jp/wr/2026/wr261126.html#22
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-11-25</id><title>【クラウド脆弱性ダイジェスト 11/25】</title><updated>2026-11-25T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 11/25】
-今日の 4 件
-1. pgactiveのバッファオーバーフロー（AWS Security Bulletins）
-2. Graph Explorerのクエリインジェクション（AWS Security Bulletins）
-3. ECS MCP Serverのデータ秘匿回避（AWS Security Bulletins）
-4. OpenSearchのSSRF脆弱性（AWS Security Bulletins）
-
-──────────
-
-1. CVE-2026-134068 - Stack-based buffer overflow in replication origin name parsing in AWS pgactive
-PostgreSQL拡張機能のpgactiveにおいて、レプリケーション元の名前解析コンポーネントに脆弱性が確認されました。特定の権限を持つ認証済みユーザーが、OSコマンドを実行できる可能性があります。
-→ https://aws.amazon.com/security/security-bulletins/rss/2026-198-aws/
-
-2. CVE-2026-134066 - Query injection via schema-derived identifiers in Graph Explorer
-Graph Explorerのバージョン3.2.1未満において、クエリ構築に関する問題が特定されました。接続されたグラフデータベースから読み込んだプロパティキーやラベルがエスケープされずに挿入される可能性があります。
-→ https://aws.amazon.com/security/security-bulletins/rss/2026-199-aws/
-
-3. CVE-2026-135614 - Sensitive data redaction bypass in the troubleshooting tool in Amazon ECS MCP Server
-Amazon ECS MCP Serverのバージョン0.1.36未満のトラブルシューティングツールに問題が確認されました。設定がデフォルトの場合に機密データが返されるおそれがあります。
-→ https://aws.amazon.com/security/security-bulletins/rss/2026-200-aws/
-
-4. CVE-2026-135414 - Server-side request forgery in snapshot repository registration in Amazon OpenSearch Service
-Amazon OpenSearch Serviceのスナップショットリポジトリ登録において、SSRFの脆弱性が確認されました。スナップショット管理権限を持つユーザーがサービス運用ノードに意図しないリクエストを送信させることができます。
-→ https://aws.amazon.com/security/security-bulletins/rss/2026-201-aws/
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>

@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-17T00:00:00+09:00</updated><entry><id>digest-2026-12-17</id><title>【クラウドダイジェスト 12/17】</title><updated>2026-12-17T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/17】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-18T00:00:00+09:00</updated><entry><id>digest-2026-12-18</id><title>【クラウドダイジェスト 12/18】</title><updated>2026-12-18T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/18】
+📰 今日の 4 件
+🟠 1. Amazon ConnectがAIエージェントの追跡機能を追加（AWS What's New）
+🟠 2. Amazon MWAAがGovCloudで利用可能に（AWS What's New）
+🟠 3. Amazon EVSが新インスタンスとサイザーを追加（AWS What's New）
+🔵 4. Railwayが無料の静的Webサイトホスティングを開始（Publickey）
+
+━━━━━━━━━━
+
+▼ 1. Amazon ConnectがAIエージェントの追跡機能を追加
+Amazon Connect Customerは、セルフサービスチャットにおけるAIエージェントのトレースやフローログの可視化機能の提供を開始しました。管理者はAIエージェントの行動確認や問題診断を行い、顧客体験を向上させることができます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Amazon MWAAがGovCloudで利用可能に
+Amazon MWAAプロビジョンド環境がAWS GovCloud（米国）リージョンで利用可能になりました。政府機関や規制産業における大規模なワークフローオーケストレーションを支援します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. Amazon EVSが新インスタンスとサイザーを追加
+Amazon EVSは、第5世代Intelプロセッサを搭載したi7ie.metal-24xlインスタンスのサポートを開始しました。また、既存のVMware環境に基づいてホストやストレージのニーズを計画するツールも提供されます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Railwayが無料の静的Webサイトホスティングを開始
+Webアプリケーションホスティングを提供するRailwayは、無料で静的Webサイトのホスティングを行える新サービス「Railway Websites」を発表しました。
+🔗 元記事：https://www.publickey1.jp/blog/26/webrailwayweb.html
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-17</id><title>【クラウドダイジェスト 12/17】</title><updated>2026-12-17T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/17】
 📰 今日の 5 件
 🟠 1. IAMがクロス組織の委任アクセスに対応（AWS What's New）
 🟠 2. Security Hubのコア機能が追加料金なしに（AWS What's New）
@@ -457,35 +488,5 @@ S3汎用バケットでS3インテリジェント・ティアリングをデフ�
 ▼ 5. MCP仕様のアップデートは年2回に定例化
 Agentic AI Foundationは、MCP仕様の今後のアップデートを3月と暮れの半年ごとに定期実施すると発表しました。
 🔗 元記事：https://www.publickey1.jp/blog/26/mcp39.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-27</id><title>【クラウドダイジェスト 11/27】</title><updated>2026-11-27T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/27】
-今日の 5 件
-1. RDS for PostgreSQL更新（AWS What's New）
-2. ELB for Envoyが提供開始（AWS What's New）
-3. OpenSearchの新エンジン機能（AWS What's New）
-4. さくらのクラウドが新基盤を発表（Publickey）
-5. さくらが新AIサービスを発表（Publickey）
-
-──────────
-
-1. Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25
-Amazon RDS for PostgreSQLが最新のマイナーバージョン（18.7、17.12、16.16、15.20、14.25）に対応しました。脆弱性の修正やバグフィックス、コミュニティによる改善が含まれています。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/
-
-2. Elastic Load Balancing for Envoy is now generally available
-AWSはオープンソースのEnvoyプロキシを実行する新しいロードバランサータイプ「ELB for Envoy」の一般提供を開始しました。専用のEC2インスタンス上で動作し、アップグレードやパッチ適用などの運用作業を軽減します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available
-
-3. Amazon OpenSearch Service new engine now joins logs, traces, and metadata
-Amazon OpenSearch Serviceの新エンジンが分散結合、高カーディナリティ集約、OpenSearchクエリDSLをサポートしました。PPLやSQLを用いて、ログ、トレース、メタデータなどの多様なデータを横断してクエリできます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-distributed-joins
-
-4. さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表
-さくらインターネットは大規模イベントにて、東京リージョンへの第三ゾーン新設を発表しました。さらに、新ネットワーク基盤や新しいデータベースサービスの投入も明らかにしています。
-→ https://www.publickey1.jp/blog/26/post_310.html
-
-5. さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定
-さくらインターネットは大規模イベントの基調講演において、システムへの組み込み用途を想定した月額固定料金のAI提供サービス「シンプルAI」を発表しました。
-→ https://www.publickey1.jp/blog/26/aiai_1.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
