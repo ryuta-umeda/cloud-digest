@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-16T00:00:00+09:00</updated><entry><id>digest-2026-12-16</id><title>【クラウドダイジェスト 12/16】</title><updated>2026-12-16T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/16】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-17T00:00:00+09:00</updated><entry><id>digest-2026-12-17</id><title>【クラウドダイジェスト 12/17】</title><updated>2026-12-17T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/17】
+📰 今日の 5 件
+🟠 1. IAMがクロス組織の委任アクセスに対応（AWS What's New）
+🟠 2. Security Hubのコア機能が追加料金なしに（AWS What's New）
+🟠 3. IAM Identity Centerが外部IdPの複数連携に対応（AWS What's New）
+🟠 4. FSx for OpenZFSが容量とクォータを大幅拡大（AWS What's New）
+🔵 5. GitHub、PRに画像や図を添付できる新機能（Publickey）
+
+━━━━━━━━━━
+
+▼ 1. IAMがクロス組織の委任アクセスに対応
+AWS IAMに、複数顧客のAWSアカウントを大規模に管理できる新機能CODAが追加されました。プロバイダーは1度のリクエストでアクセスを申請し、顧客側で共有範囲や期間を承認できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Security Hubのコア機能が追加料金なしに
+AWS Security Hubのコア機能が追加料金なしで利用できるようになりました。Essentialsプランなしで、複数のAWSセキュリティサービスの検出結果を1箇所で一元的に確認・対応できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. IAM Identity Centerが外部IdPの複数連携に対応
+1つのIAM Identity Centerインスタンスに、最大3つの外部IDプロバイダーを接続できるようになりました。SAML 2.0に対応し、異なるIdPのユーザーが既存の認証情報でアクセス可能です。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. FSx for OpenZFSが容量とクォータを大幅拡大
+ファイルシステムあたりの最大ボリューム数が最大16倍、ボリュームあたりのユーザーおよびグループクォータが最大20倍に拡張されました。より多くのワークロードを実行し、管理の簡素化とコスト最適化が可能です。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. GitHub、PRに画像や図を添付できる新機能
+GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。
+🔗 元記事：https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-16</id><title>【クラウドダイジェスト 12/16】</title><updated>2026-12-16T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/16】
 📰 今日の 5 件
 🟠 1. VPC Flow LogsがTransit Gatewayに対応（AWS What's New）
 🟠 2. EKSがEventBridgeに対応（AWS What's New）
@@ -449,35 +487,5 @@ Amazon OpenSearch Serviceの新エンジンが分散結合、高カーディナ�
 5. さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定
 さくらインターネットは大規模イベントの基調講演において、システムへの組み込み用途を想定した月額固定料金のAI提供サービス「シンプルAI」を発表しました。
 → https://www.publickey1.jp/blog/26/aiai_1.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-26</id><title>【クラウドダイジェスト 11/26】</title><updated>2026-11-26T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/26】
-今日の 5 件
-1. AWS LambdaがMicroVMのオーケストレーションに対応（AWS What's New）
-2. Amazon CloudWatch OmniがPagerDutyと統合（AWS What's New）
-3. イスラエルリージョンでEC2 M8gインスタンス提供開始（AWS What's New）
-4. 音声エージェント向け次世代モデル「Amazon Transcribe Turbo（AWS What's New）
-5. MCPに新機能「Skills over MCP」が登場（Publickey）
-
-──────────
-
-1. AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions
-AWS LambdaでMicroVMのライフサイクル管理や耐久性のある操作を行う開発者プレビューが開始されました。分離されたサンドボックス環境でコードを実行するアプリケーションの構築に利用できます。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/
-
-2. Amazon CloudWatch Omni now integrates with PagerDuty
-CloudWatch OmniのアラートからPagerDutyのインシデントを自動作成できるようになりました。通知の手順を削減し、一貫したインシデント管理ワークフローを実現します。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/
-
-3. Amazon EC2 M8g instances are now available in Israel (Tel Aviv)
-イスラエル（テルアビブ）リージョンにおいて、AWS Graviton4プロセッサを搭載したAmazon EC2 M8gインスタンスが利用可能になりました。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m8g-instances-telaviv-region/
-
-4. Amazon Transcribe Turbo: more accurate transcripts and natural turn-taking for voice agents, now in public preview
-音声認識の精度向上や自然なターンテイキングをサポートする次世代の音声文字変換モデルが公開プレビューとして提供開始されました。
-→ https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/
-
-5. MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供
-AIエージェントと外部ツールを接続するMCPのβ版新機能として、ツールとの接続だけでなく使い方のスキルも提供可能になりました。
-→ https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
