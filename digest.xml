@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-18T00:00:00+09:00</updated><entry><id>digest-2026-12-18</id><title>【クラウドダイジェスト 12/18】</title><updated>2026-12-18T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/18】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-21T00:00:00+09:00</updated><entry><id>digest-2026-12-21</id><title>【クラウドダイジェスト 12/21】</title><updated>2026-12-21T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/21】
+📰 今日の 5 件
+🟠 1. Aurora DSQLが3活性リージョンピアリングに対応（AWS What's New）
+🟠 2. Amazon Aurora DSQLがPostgreSQLトリガーに対応（AWS What's New）
+🟠 3. Lambda耐久性関数の一括停止機能（AWS What's New）
+🟠 4. Amazon SESのDomain Connect対応（AWS What's New）
+🟠 5. Apache Icebergのマテリアライズドビュー（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. Aurora DSQLが3活性リージョンピアリングに対応
+Amazon Aurora DSQLが3つのアクティブなリージョン間クラスターピアリングをサポートしました。すべてのリージョンで読み書きが可能で、単一の強力な一貫性を持つデータベースを提供します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Amazon Aurora DSQLがPostgreSQLトリガーに対応
+Amazon Aurora DSQLがPostgreSQLトリガーをサポートしました。テーブルやビューの変更時にPL/pgSQLで記述した関数を自動実行できるようになります。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. Lambda耐久性関数の一括停止機能
+AWS Lambdaの耐久性関数で、実行中の複数の処理を1回のリクエストで一括停止できるようになりました。大規模運用時のインシデント対応などを効率化します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Amazon SESのDomain Connect対応
+Amazon SESがDomain Connectによる自動ドメイン検証をサポートしました。主要なDNSプロバイダーを利用して自動的にDNSレコードを適用できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. Apache Icebergのマテリアライズドビュー
+SQLのみでデータレイクパイプラインの構築を可能にするApache Icebergのマテリアライズドビューが発表されました。複雑なクエリの実行速度が最大9倍向上します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-18</id><title>【クラウドダイジェスト 12/18】</title><updated>2026-12-18T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/18】
 📰 今日の 4 件
 🟠 1. Amazon ConnectがAIエージェントの追跡機能を追加（AWS What's New）
 🟠 2. Amazon MWAAがGovCloudで利用可能に（AWS What's New）
@@ -450,43 +488,5 @@ AWSは、AIエージェントに仕様とコードからLeanコードを生成�
 ▼ 5. AIネイティブなOffice製品群を発表
 AWSは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。
 🔗 元記事：https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-11-30</id><title>【クラウドダイジェスト 11/30】</title><updated>2026-11-30T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 11/30】
-📰 今日の 5 件
-🟠 1. AWS Glueでデータ資産の系統追跡が可能に（AWS What's New）
-🟠 2. ACMがEssentialsとProプランを提供（AWS What's New）
-🟠 3. OpenSearchで超大規模ベクトル検索をサポート（AWS What's New）
-🟠 4. S3のデフォルトストレージに階層化を設定可能（AWS What's New）
-🔵 5. MCP仕様のアップデートは年2回に定例化（Publickey）
-
-━━━━━━━━━━
-
-▼ 1. AWS Glueでデータ資産の系統追跡が可能に
-AWS Glue Data CatalogがデータおよびAI資産の系統を自動的にキャプチャし、パイプラインの追跡や依存関係の評価を支援します。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 2. ACMがEssentialsとProプランを提供
-複数アカウント環境における証明書を1つの画面で一元的に表示し、管理できる新しいACMプランが一般提供開始されました。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 3. OpenSearchで超大規模ベクトル検索をサポート
-Amazon OpenSearch Serviceが単一ドメインでの兆スケールのベクトル保存と高速な検索に対応しました。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 4. S3のデフォルトストレージに階層化を設定可能
-S3汎用バケットでS3インテリジェント・ティアリングをデフォルトのストレージクラスとして設定できるようになりました。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 5. MCP仕様のアップデートは年2回に定例化
-Agentic AI Foundationは、MCP仕様の今後のアップデートを3月と暮れの半年ごとに定期実施すると発表しました。
-🔗 元記事：https://www.publickey1.jp/blog/26/mcp39.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
