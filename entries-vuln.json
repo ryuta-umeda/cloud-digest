@@ -1,5 +1,11 @@
 [
   {
+    "id": "vuln-2026-12-22",
+    "title": "【クラウド脆弱性ダイジェスト 12/22】",
+    "published": "2026-12-22T00:00:00+09:00",
+    "body": "【クラウド脆弱性ダイジェスト 12/22】\n📰 今日の 8 件\n🔴 1. AWS Serverless MCP Serverの脆弱性（AWS Security Bulletins）\n🟢 2. Node.js 26の重大な脆弱性（Google Cloud Security Bulletins）\n🟢 3. VMware製品の複数脆弱性（Google Cloud Security Bulletins）\n🟢 4. AMD EPYCプロセッサの脆弱性（Google Cloud Security Bulletins）\n🟢 5. Istioにおける複数のセキュリティ課題（Google Cloud Security Bulletins）\n🟢 6. LinuxカーネルIPv4 TCPの脆弱性（Google Cloud Security Bulletins）\n🟢 7. eMudhra中間CAの秘密鍵漏洩（Google Cloud Security Bulletins）\n🟢 8. PHPコアのPHP2Shell脆弱性（Google Cloud Security Bulletins）\n\n━━━━━━━━━━\n\n▼ 1. AWS Serverless MCP Serverの脆弱性\nAWS Serverless MCP ServerのWebアプリケーションデプロイツールにテンプレートインジェクションの脆弱性が確認されました。エージェントが処理するコンテンツを制御する攻撃者によって、ユーザーのAWSアカウント内でIAMロールを含むリソースが作成される可能性があります。\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Node.js 26の重大な脆弱性\nNode.js 26の26.15.1未満のバージョンに重大な脆弱性（CVE-2026-143945）が影響を与えています。不正なJSONを送信する認証されていないリモートユーザーによって、プロセスがクラッシュしたり任意コードが実行されたりする恐れがあります。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-101\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. VMware製品の複数脆弱性\nBroadcom社よりVMware ESXiおよびvCenterに関する複数の脆弱性が報告されました。Google Cloud VMware EngineおよびVMware solution on Google Cloudにおける詳細や修復ガイダンスが提供されています。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-100\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. AMD EPYCプロセッサの脆弱性\n第5世代AMD EPYCプロセッサに影響を与える脆弱性が開示されました。特定の条件下において、攻撃者がストアキューやL1データキャッシュからデータを推測し、権限境界を越えて機密情報が漏洩する可能性があります。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-081\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. Istioにおける複数のセキュリティ課題\nIstioにおいて複数のセキュリティ脆弱性が発見されました。詳細や具体的な手順についてはCloud Service Meshのセキュリティbulletinを参照してください。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-080\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 6. LinuxカーネルIPv4 TCPの脆弱性\nLinuxカーネルのIPv4 TCPスタックで脆弱性（CVE-2026-98432）が発見されました。この欠陥によりカーネルパニックやコンテナからの脱出を引き起こす可能性があり、コンテナ内の特権を持たないプロセスからトリガーされる恐れがあります。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-078\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 7. eMudhra中間CAの秘密鍵漏洩\neMudhraに関連する中間認証局の秘密鍵漏洩に伴い、影響を受けるルートを信頼するアウトバウンドTLS接続が中間者攻撃に対して脆弱になっています。ApigeeランタイムからのアウトバウンドHTTPS接続などが影響を受けます。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-077\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 8. PHPコアのPHP2Shell脆弱性\nPHPコアにおける2つの脆弱性により、脆弱なPHPバージョンを実行しているサーバー上で攻撃者がコードをリモート実行する恐れがあります。影響は顧客が運用するApigeeデベロッパーポータル等に限定されます。\n🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-072\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "vuln-2026-12-21",
     "title": "【クラウド脆弱性ダイジェスト 12/21】",
     "published": "2026-12-21T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウド脆弱性ダイジェスト 12/1】",
     "published": "2026-12-01T00:00:00+09:00",
     "body": "【クラウド脆弱性ダイジェスト 12/1】\n📰 今日の 2 件\n🟡 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)（JPCERT/CC）\n🔴 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools（AWS Security Bulletins）\n\n━━━━━━━━━━\n\n▼ 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)\n🔗 元記事：https://www.jpcert.or.jp/at/2026/at260036.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools\n🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "vuln-2026-11-27",
-    "title": "【クラウド脆弱性ダイジェスト 11/27】",
-    "published": "2026-11-27T00:00:00+09:00",
-    "body": "【クラウド脆弱性ダイジェスト 11/27】\n今日の 1 件\n1. VMware製品の複数脆弱性（Google Cloud Security Bulletins）\n\n──────────\n\n1. GCP-2026-091\nVMware vCenterやESXi等において複数の脆弱性が確認された。Google Cloud VMware Engine等に影響があり、対応には提供される情報や製品別の解決策を確認する必要がある。\n→ https://docs.cloud.google.com/support/bulletins/index#gcp-2026-091\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]

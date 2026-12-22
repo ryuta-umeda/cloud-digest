@@ -1,5 +1,11 @@
 [
   {
+    "id": "digest-2026-12-22",
+    "title": "【クラウドダイジェスト 12/22】",
+    "published": "2026-12-22T00:00:00+09:00",
+    "body": "【クラウドダイジェスト 12/22】\n📰 今日の 5 件\n🟠 1. Claudeの最新モデルがAWSで利用可能に（AWS What's New）\n🟠 2. Amazon SQSが最大100個の属性に対応（AWS What's New）\n🟠 3. セキュリティグループのカスタムルール制限に対応（AWS What's New）\n🟠 4. S3 File GatewayがLDAPSをサポート（AWS What's New）\n🔵 5. JetBrainsが新IDE「JetBrains Focus」発表（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. Claudeの最新モデルがAWSで利用可能に\nAWSにて「Claude Sonnet 5.6」および「Claude Opus 5.6」が提供開始されました。日常のコーディングや複雑なプロフェッショナル業務において、より高い品質の出力をサポートします。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Amazon SQSが最大100個の属性に対応\nAmazon SQSでは、1メッセージあたりに添付できるメッセージ属性が従来の10個から最大100個に拡張されました。標準キューおよびFIFOキューの両方で、より豊富なメタデータの付与が可能になります。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. セキュリティグループのカスタムルール制限に対応\nAmazon VPCにて、セキュリティグループごとのインバウンドおよびアウトバウンドの最大ルール数を個別に設定できるようになりました。リソースごとに異なる制限を柔軟に構成できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. S3 File GatewayがLDAPSをサポート\nAWS Storage Gatewayでは、S3 File GatewayとMicrosoft Active Directory間の通信においてLDAPSがサポートされました。ドメインコントローラー間のディレクトリトラフィックを暗号化します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. JetBrainsが新IDE「JetBrains Focus」発表\nJetBrainsは、既存IDEの後継となる「JetBrains Focus」を発表しました。基本無料で全プログラミング言語に対応し、AIエージェントが標準搭載されています。\n🔗 元記事：https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "digest-2026-12-21",
     "title": "【クラウドダイジェスト 12/21】",
     "published": "2026-12-21T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウドダイジェスト 12/3】",
     "published": "2026-12-03T00:00:00+09:00",
     "body": "【クラウドダイジェスト 12/3】\n📰 今日の 5 件\n🔵 1. Amazon Ergo公開（Publickey）\n🟠 2. AI活用コンプライアンスサービス（AWS What's New）\n🟠 3. AthenaがDuckDBに対応（AWS What's New）\n🔵 4. マルチクラウドのAIエージェント管理（Publickey）\n🟠 5. 高頻度Graviton5インスタンス（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. Amazon Ergo公開\nAWSがソフトウェア開発やAIエージェント向けに最適化された、独自開発のオープンウェイト推論モデル「Amazon Ergo」を発表しました。\n🔗 元記事：https://www.publickey1.jp/blog/26/awsamazon_ergoai.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. AI活用コンプライアンスサービス\nAWS Assuranceが一般提供を開始しました。AIにより証拠収集の負担を軽減し、15以上の規制フレームワークに対する監査準備を継続的にサポートします。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. AthenaがDuckDBに対応\nAmazon AthenaがDuckDBエンジンを搭載し、プレビューとして提供開始されました。大規模データセットでのクエリ速度向上とコスト削減を実現します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. マルチクラウドのAIエージェント管理\nAWS、Azure、Google Cloud上で稼働するすべてのAIエージェントを自動検出・把握する「AWS Continuum for agents」がプレビュー公開されました。\n🔗 元記事：https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. 高頻度Graviton5インスタンス\n電子設計自動化（EDA）やリレーショナルデータベース向けに最適化された、高頻度Graviton5プロセッサ搭載のEC2 X9gdzインスタンスがプレビュー発表されました。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "digest-2026-12-01",
-    "title": "【クラウドダイジェスト 12/1】",
-    "published": "2026-12-01T00:00:00+09:00",
-    "body": "【クラウドダイジェスト 12/1】\n📰 今日の 5 件\n🟠 1. EBSがAdaptive Volumesを発表（AWS What's New）\n🟠 2. EBSがマルチAZボリュームに対応（AWS What's New）\n🟠 3. AWS Amplifyのリニューアル（AWS What's New）\n🔵 4. AWSが「Project C2」を発表（Publickey）\n🔵 5. AIネイティブなOffice製品群を発表（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. EBSがAdaptive Volumesを発表\nAmazon EBSは、プロビジョニングしたサイズではなく使用したストレージ容量に基づいて課金される、新しいAdaptive Volumesを発表しました。これにより、未使用のストレージ費用を支払うことなく将来の成長に向けたサイジングが可能になります。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. EBSがマルチAZボリュームに対応\nAmazon EBSは、リージョン内のレジリエンスを向上させるため、マルチAZボリュームのサポートを開始しました。データが2つの独立した可用性ゾーンに同期書き込みされ、可用性と耐久性が向上します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. AWS Amplifyのリニューアル\nAWS Amplifyは、ホスティング、PostgreSQLデータベース、認証、自動生成されるData APIを1つのサービスで提供するように再導入されました。フレームワークを問わず、1分未満でコードからライブURLへ移行できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. AWSが「Project C2」を発表\nAWSは、AIエージェントに仕様とコードからLeanコードを生成させ、数学的な論理検証を行ってバグを発見・修正する「Project C2」を発表しました。非常に稀にしか発生しないバグのデバッグが可能です。\n🔗 元記事：https://www.publickey1.jp/blog/26/awsproject_c2ailean.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. AIネイティブなOffice製品群を発表\nAWSは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。\n🔗 元記事：https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]
