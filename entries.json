@@ -1,5 +1,11 @@
 [
   {
+    "id": "digest-2026-12-23",
+    "title": "【クラウドダイジェスト 12/23】",
+    "published": "2026-12-23T00:00:00+09:00",
+    "body": "【クラウドダイジェスト 12/23】\n📰 今日の 5 件\n🟠 1. Cognitoが共有ブランド設定をサポート（AWS What's New）\n🟠 2. S3 Filesが欧州ソブリンクラウドで利用可能に（AWS What's New）\n🟠 3. RDS PostgreSQLの拡張サポート版が登場（AWS What's New）\n🟠 4. メール変更にマルチパーティ承認を導入（AWS What's New）\n🔵 5. Aurora DSQLに新リカバリ機能（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. Cognitoが共有ブランド設定をサポート\nAmazon Cognitoは、ユーザープール内の複数のアプリクライアントに対して、1つの管理対象ログインブランドスタイルと利用規約ドキュメントを割り当てられる機能をサポートしました。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. S3 Filesが欧州ソブリンクラウドで利用可能に\nAmazon S3 FilesがAWSヨーロピアンソブリンクラウドで利用可能になりました。S3データにファイルシステムとしてアクセスできる共有ファイルシステムを提供します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. RDS PostgreSQLの拡張サポート版が登場\nAmazon RDS for PostgreSQLは、長期サポート期間向けに新しいマイナーバージョンの拡張サポートを発表しました。重大な脆弱性やバグに対する修正を提供します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. メール変更にマルチパーティ承認を導入\nAWS Organizationsは、管理アカウントのプライマリメールアドレス変更に対するマルチパーティ承認のサポートを開始しました。複数人の承認を必須に設定できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. Aurora DSQLに新リカバリ機能\nAmazon Aurora DSQLの新機能として、ナノ秒単位で時刻を指定できるポイントインタイムリカバリが利用可能になりました。\n🔗 元記事：https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "digest-2026-12-22",
     "title": "【クラウドダイジェスト 12/22】",
     "published": "2026-12-22T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウドダイジェスト 12/4】",
     "published": "2026-12-04T00:00:00+09:00",
     "body": "【クラウドダイジェスト 12/4】\n📰 今日の 5 件\n🟠 1. Aurora PostgreSQLがS3 Tables統合に対応（AWS What's New）\n🟠 2. AWS AI FactoriesでClaudeやOpenAIモデルを提供（AWS What's New）\n🟠 3. Amazon SESがグローバル共有配信機能を提供（AWS What's New）\n🟠 4. AWS Cloud WANがポリシーのドライランに対応（AWS What's New）\n🔵 5. Aurora PostgreSQLのデータベースブランチ機能（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. Aurora PostgreSQLがS3 Tables統合に対応\nAmazon Aurora PostgreSQLはAmazon S3 Tablesとの統合（プレビュー）を発表しました。運用データをApache IcebergテーブルとしてS3 Tablesへ継続的にレプリケーションします。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. AWS AI FactoriesでClaudeやOpenAIモデルを提供\nAWS AI Factoriesは、顧客自身のデータセンターで実行するAmazon Bedrock経由のAnthropic製ClaudeモデルおよびOpenAIモデルの提供を発表しました。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. Amazon SESがグローバル共有配信機能を提供\nAmazon SESはGlobal Shared Deliveryを発表しました。複数リージョンで運用されるウォーム済みの共有IPアドレスを活用し、メールの到達性を向上させます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. AWS Cloud WANがポリシーのドライランに対応\nAWS Cloud WANはPolicy Dry Runに対応しました。コアネットワークポリシーの変更が稼働前に与える影響をプレビューし、接続への影響を確認できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. Aurora PostgreSQLのデータベースブランチ機能\nAmazon Web ServicesはAmazon Aurora PostgreSQLの新機能として、データベースのブランチ作成機能をプレビュー公開しました。\n🔗 元記事：https://www.publickey1.jp/blog/26/awspostgresql.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "digest-2026-12-03",
-    "title": "【クラウドダイジェスト 12/3】",
-    "published": "2026-12-03T00:00:00+09:00",
-    "body": "【クラウドダイジェスト 12/3】\n📰 今日の 5 件\n🔵 1. Amazon Ergo公開（Publickey）\n🟠 2. AI活用コンプライアンスサービス（AWS What's New）\n🟠 3. AthenaがDuckDBに対応（AWS What's New）\n🔵 4. マルチクラウドのAIエージェント管理（Publickey）\n🟠 5. 高頻度Graviton5インスタンス（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. Amazon Ergo公開\nAWSがソフトウェア開発やAIエージェント向けに最適化された、独自開発のオープンウェイト推論モデル「Amazon Ergo」を発表しました。\n🔗 元記事：https://www.publickey1.jp/blog/26/awsamazon_ergoai.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. AI活用コンプライアンスサービス\nAWS Assuranceが一般提供を開始しました。AIにより証拠収集の負担を軽減し、15以上の規制フレームワークに対する監査準備を継続的にサポートします。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. AthenaがDuckDBに対応\nAmazon AthenaがDuckDBエンジンを搭載し、プレビューとして提供開始されました。大規模データセットでのクエリ速度向上とコスト削減を実現します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. マルチクラウドのAIエージェント管理\nAWS、Azure、Google Cloud上で稼働するすべてのAIエージェントを自動検出・把握する「AWS Continuum for agents」がプレビュー公開されました。\n🔗 元記事：https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. 高頻度Graviton5インスタンス\n電子設計自動化（EDA）やリレーショナルデータベース向けに最適化された、高頻度Graviton5プロセッサ搭載のEC2 X9gdzインスタンスがプレビュー発表されました。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]

@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-22T00:00:00+09:00</updated><entry><id>vuln-2026-12-22</id><title>【クラウド脆弱性ダイジェスト 12/22】</title><updated>2026-12-22T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/22】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウド脆弱性ダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest-vuln.xml</id><updated>2026-12-23T00:00:00+09:00</updated><entry><id>vuln-2026-12-23</id><title>【クラウド脆弱性ダイジェスト 12/23】</title><updated>2026-12-23T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/23】
+📰 今日の 4 件
+🔴 1. DJLのモデル読み込みにおけるコード実行（AWS Security Bulletins）
+🟢 2. VMware Aria等における脆弱性（Google Cloud Security Bulletins）
+🟢 3. VMware vCenter等の重大な脆弱性（Google Cloud Security Bulletins）
+🟢 4. Dataform等のパストラバーサル（Google Cloud Security Bulletins）
+
+━━━━━━━━━━
+
+▼ 1. DJLのモデル読み込みにおけるコード実行
+Deep Java Library (DJL) のモデル読み込みコンポーネントに脆弱性が確認されました。プリコンパイル済みのJavaクラスやJARファイルを含むモデルパッケージを処理する際に問題が生じる可能性があります。
+🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. VMware Aria等における脆弱性
+VMware Aria OperationsおよびVMware Cloud Foundationに関する脆弱性情報が公開されています。Broadcomから修正パッチが提供される予定です。
+🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-086
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. VMware vCenter等の重大な脆弱性
+VMware vCenterおよびVMware Cloud Foundationにおいて重大な脆弱性が確認されています。回避策は知られておらず、各セキュリティ情報に基づく対応が求められます。
+🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-085
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Dataform等のパストラバーサル
+Dataform、BigQuery Studio、Colab EnterpriseのGit統合機能等でパストラバーサル脆弱性が発見されました。認証されたリモート攻撃者がプライベートファイルの閲覧や任意ファイルの作成を行う可能性がありました。
+🔗 元記事：https://docs.cloud.google.com/support/bulletins/index#gcp-2026-084
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-12-22</id><title>【クラウド脆弱性ダイジェスト 12/22】</title><updated>2026-12-22T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/22】
 📰 今日の 8 件
 🔴 1. AWS Serverless MCP Serverの脆弱性（AWS Security Bulletins）
 🟢 2. Node.js 26の重大な脆弱性（Google Cloud Security Bulletins）
@@ -443,20 +474,5 @@ JPCERT/CCのWeekly Reportによると、複数のVMware製品に脆弱性が確�
 ▼ 8. 複数のElastic製品の脆弱性
 JPCERT/CCのWeekly Reportにおいて、複数のElastic製品に脆弱性が存在することが報告されています。詳細はJPCERT/CCのページをご確認ください。
 🔗 元記事：https://www.jpcert.or.jp/wr/2026/wr261202.html#12
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>vuln-2026-12-01</id><title>【クラウド脆弱性ダイジェスト 12/1】</title><updated>2026-12-01T00:00:00+09:00</updated><content type="text">【クラウド脆弱性ダイジェスト 12/1】
-📰 今日の 2 件
-🟡 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)（JPCERT/CC）
-🔴 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools（AWS Security Bulletins）
-
-━━━━━━━━━━
-
-▼ 1. 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
-🔗 元記事：https://www.jpcert.or.jp/at/2026/at260036.html
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 2. CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools
-🔗 元記事：https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
