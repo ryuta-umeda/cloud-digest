@@ -1,5 +1,11 @@
 [
   {
+    "id": "digest-2026-12-24",
+    "title": "【クラウドダイジェスト 12/24】",
+    "published": "2026-12-24T00:00:00+09:00",
+    "body": "【クラウドダイジェスト 12/24】\n📰 今日の 5 件\n🟠 1. 新しいAWS体験が4つのリージョンで利用可能に（AWS What's New）\n🟠 2. Amazon AuroraがPostgreSQLの新バージョンに対応（AWS What's New）\n🟠 3. 閉鎖したAWSアカウントのセルフサービス再開が可能に（AWS What's New）\n🟠 4. Amazon SESがハイブリッド耐量子TLSに対応（AWS What's New）\n🔵 5. 国内企業の生成AI利用実態に関する調査結果（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. 新しいAWS体験が4つのリージョンで利用可能に\nアイルランド、ロンドン、ムンバイ、東京の4つのAWSリージョンで、新しいAWS体験が利用できるようになりました。ユーザーや構築環境により近いリージョンでプロジェクトを開始できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Amazon AuroraがPostgreSQLの新バージョンに対応\nAmazon Aurora PostgreSQL互換エディションが、最新のマイナーバージョンである18.7や17.12などのサポートを開始しました。コミュニティのバグ修正や脆弱性対策が含まれています。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. 閉鎖したAWSアカウントのセルフサービス再開が可能に\n閉鎖期間中であれば、自身で閉鎖したスタンドアロンやメンバーなどのAWSアカウントをセルフサービスで再開できるようになりました。ルートユーザーでサインインして手続きを行えます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. Amazon SESがハイブリッド耐量子TLSに対応\nAmazon SESがML-KEMを用いたハイブリッド耐量子鍵交換のサポートを開始しました。将来の量子コンピュータによる解読リスクからメールやAPIのトラフィックを保護します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. 国内企業の生成AI利用実態に関する調査結果\n矢野経済研究所が国内企業の生成AI利用実態に関する調査結果を発表しました。全社的に活用している企業が約3割、一部の部署で活用している企業が約4割を占めています。\n🔗 元記事：https://www.publickey1.jp/blog/26/ai3040.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "digest-2026-12-23",
     "title": "【クラウドダイジェスト 12/23】",
     "published": "2026-12-23T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウドダイジェスト 12/7】",
     "published": "2026-12-07T00:00:00+09:00",
     "body": "【クラウドダイジェスト 12/7】\n📰 今日の 4 件\n🟠 1. AWS Interconnectが提供開始（AWS What's New）\n🟠 2. Amazon BedrockでGLM 5.4が利用可能に（AWS What's New）\n🔵 3. ターミナルマルチプレクサ「Rex」Mac版リリース（Publickey）\n🔵 4. Next.js 16.5でGo言語による開発が可能に（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. AWS Interconnectが提供開始\nMegaportのネットワークを利用し、データセンターや拠点からAWSへの管理されたプライベート接続が一般提供開始されました。クロスコネクトの注文やルーターの設定不要で、物理的に異なる2か所でプロビジョニングされます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Amazon BedrockでGLM 5.4が利用可能に\nZ.aiのフラグシップモデル「GLM 5.4」がAmazon Bedrockで一般提供開始されました。従来のソフトウェア開発に加え、ゲーム構築や動画作成、3D・機械モデル設計などのタスクをサポートします。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. ターミナルマルチプレクサ「Rex」Mac版リリース\nミッチェル・ハシモト氏が開発を主導するSuperlogical初のプロダクト「Rex」のMac版が正式リリースされました。Windows版もアーリーアクセスとして提供が開始されています。\n🔗 元記事：https://www.publickey1.jp/blog/26/rexmacwindows.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. Next.js 16.5でGo言語による開発が可能に\nVercelはWebアプリケーションフレームワークの最新版「Next.js 16.5」をリリースしました。これによりGo言語によるWebアプリケーション開発が可能となっています。\n🔗 元記事：https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "digest-2026-12-04",
-    "title": "【クラウドダイジェスト 12/4】",
-    "published": "2026-12-04T00:00:00+09:00",
-    "body": "【クラウドダイジェスト 12/4】\n📰 今日の 5 件\n🟠 1. Aurora PostgreSQLがS3 Tables統合に対応（AWS What's New）\n🟠 2. AWS AI FactoriesでClaudeやOpenAIモデルを提供（AWS What's New）\n🟠 3. Amazon SESがグローバル共有配信機能を提供（AWS What's New）\n🟠 4. AWS Cloud WANがポリシーのドライランに対応（AWS What's New）\n🔵 5. Aurora PostgreSQLのデータベースブランチ機能（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. Aurora PostgreSQLがS3 Tables統合に対応\nAmazon Aurora PostgreSQLはAmazon S3 Tablesとの統合（プレビュー）を発表しました。運用データをApache IcebergテーブルとしてS3 Tablesへ継続的にレプリケーションします。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. AWS AI FactoriesでClaudeやOpenAIモデルを提供\nAWS AI Factoriesは、顧客自身のデータセンターで実行するAmazon Bedrock経由のAnthropic製ClaudeモデルおよびOpenAIモデルの提供を発表しました。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. Amazon SESがグローバル共有配信機能を提供\nAmazon SESはGlobal Shared Deliveryを発表しました。複数リージョンで運用されるウォーム済みの共有IPアドレスを活用し、メールの到達性を向上させます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. AWS Cloud WANがポリシーのドライランに対応\nAWS Cloud WANはPolicy Dry Runに対応しました。コアネットワークポリシーの変更が稼働前に与える影響をプレビューし、接続への影響を確認できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. Aurora PostgreSQLのデータベースブランチ機能\nAmazon Web ServicesはAmazon Aurora PostgreSQLの新機能として、データベースのブランチ作成機能をプレビュー公開しました。\n🔗 元記事：https://www.publickey1.jp/blog/26/awspostgresql.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]

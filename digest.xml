@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-23T00:00:00+09:00</updated><entry><id>digest-2026-12-23</id><title>【クラウドダイジェスト 12/23】</title><updated>2026-12-23T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/23】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-24T00:00:00+09:00</updated><entry><id>digest-2026-12-24</id><title>【クラウドダイジェスト 12/24】</title><updated>2026-12-24T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/24】
+📰 今日の 5 件
+🟠 1. 新しいAWS体験が4つのリージョンで利用可能に（AWS What's New）
+🟠 2. Amazon AuroraがPostgreSQLの新バージョンに対応（AWS What's New）
+🟠 3. 閉鎖したAWSアカウントのセルフサービス再開が可能に（AWS What's New）
+🟠 4. Amazon SESがハイブリッド耐量子TLSに対応（AWS What's New）
+🔵 5. 国内企業の生成AI利用実態に関する調査結果（Publickey）
+
+━━━━━━━━━━
+
+▼ 1. 新しいAWS体験が4つのリージョンで利用可能に
+アイルランド、ロンドン、ムンバイ、東京の4つのAWSリージョンで、新しいAWS体験が利用できるようになりました。ユーザーや構築環境により近いリージョンでプロジェクトを開始できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Amazon AuroraがPostgreSQLの新バージョンに対応
+Amazon Aurora PostgreSQL互換エディションが、最新のマイナーバージョンである18.7や17.12などのサポートを開始しました。コミュニティのバグ修正や脆弱性対策が含まれています。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. 閉鎖したAWSアカウントのセルフサービス再開が可能に
+閉鎖期間中であれば、自身で閉鎖したスタンドアロンやメンバーなどのAWSアカウントをセルフサービスで再開できるようになりました。ルートユーザーでサインインして手続きを行えます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Amazon SESがハイブリッド耐量子TLSに対応
+Amazon SESがML-KEMを用いたハイブリッド耐量子鍵交換のサポートを開始しました。将来の量子コンピュータによる解読リスクからメールやAPIのトラフィックを保護します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. 国内企業の生成AI利用実態に関する調査結果
+矢野経済研究所が国内企業の生成AI利用実態に関する調査結果を発表しました。全社的に活用している企業が約3割、一部の部署で活用している企業が約4割を占めています。
+🔗 元記事：https://www.publickey1.jp/blog/26/ai3040.html
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-23</id><title>【クラウドダイジェスト 12/23】</title><updated>2026-12-23T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/23】
 📰 今日の 5 件
 🟠 1. Cognitoが共有ブランド設定をサポート（AWS What's New）
 🟠 2. S3 Filesが欧州ソブリンクラウドで利用可能に（AWS What's New）
@@ -450,43 +488,5 @@ Z.aiのフラグシップモデル「GLM 5.4」がAmazon Bedrockで一般提供�
 ▼ 4. Next.js 16.5でGo言語による開発が可能に
 VercelはWebアプリケーションフレームワークの最新版「Next.js 16.5」をリリースしました。これによりGo言語によるWebアプリケーション開発が可能となっています。
 🔗 元記事：https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-04</id><title>【クラウドダイジェスト 12/4】</title><updated>2026-12-04T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/4】
-📰 今日の 5 件
-🟠 1. Aurora PostgreSQLがS3 Tables統合に対応（AWS What's New）
-🟠 2. AWS AI FactoriesでClaudeやOpenAIモデルを提供（AWS What's New）
-🟠 3. Amazon SESがグローバル共有配信機能を提供（AWS What's New）
-🟠 4. AWS Cloud WANがポリシーのドライランに対応（AWS What's New）
-🔵 5. Aurora PostgreSQLのデータベースブランチ機能（Publickey）
-
-━━━━━━━━━━
-
-▼ 1. Aurora PostgreSQLがS3 Tables統合に対応
-Amazon Aurora PostgreSQLはAmazon S3 Tablesとの統合（プレビュー）を発表しました。運用データをApache IcebergテーブルとしてS3 Tablesへ継続的にレプリケーションします。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 2. AWS AI FactoriesでClaudeやOpenAIモデルを提供
-AWS AI Factoriesは、顧客自身のデータセンターで実行するAmazon Bedrock経由のAnthropic製ClaudeモデルおよびOpenAIモデルの提供を発表しました。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 3. Amazon SESがグローバル共有配信機能を提供
-Amazon SESはGlobal Shared Deliveryを発表しました。複数リージョンで運用されるウォーム済みの共有IPアドレスを活用し、メールの到達性を向上させます。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 4. AWS Cloud WANがポリシーのドライランに対応
-AWS Cloud WANはPolicy Dry Runに対応しました。コアネットワークポリシーの変更が稼働前に与える影響をプレビューし、接続への影響を確認できます。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 5. Aurora PostgreSQLのデータベースブランチ機能
-Amazon Web ServicesはAmazon Aurora PostgreSQLの新機能として、データベースのブランチ作成機能をプレビュー公開しました。
-🔗 元記事：https://www.publickey1.jp/blog/26/awspostgresql.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
