@@ -1,5 +1,11 @@
 [
   {
+    "id": "digest-2026-12-25",
+    "title": "【クラウドダイジェスト 12/25】",
+    "published": "2026-12-25T00:00:00+09:00",
+    "body": "【クラウドダイジェスト 12/25】\n📰 今日の 5 件\n🟠 1. EC2 M8aインスタンスがロンドンで提供開始（AWS What's New）\n🟠 2. RDSがSQL Serverの最新更新に対応（AWS What's New）\n🟠 3. ECS Service ConnectがFIPS対応（AWS What's New）\n🟠 4. Windows 11 BYOLのインプレースアップグレード（AWS What's New）\n🟠 5. BedrockでClaude新モデルがEU推論に対応（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. EC2 M8aインスタンスがロンドンで提供開始\n欧州（ロンドン）リージョンで汎用Amazon EC2 M8aインスタンスが利用可能になりました。 第5世代AMD EPYCプロセッサを搭載し、M7aと比較して最大30%のパフォーマンス向上が見込まれます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. RDSがSQL Serverの最新更新に対応\nAmazon RDS for SQL Serverが、Microsoft SQL Serverの最新の累積的更新（CU）およびGDRアップデートに対応しました。 SQL Server 2017から2025までの各バージョンが含まれています。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. ECS Service ConnectがFIPS対応\nAmazon ECS Service Connectが、FargateやEC2などの環境でFIPSモードをサポートしました。 FIPS準拠の暗号スイートを使用して、サービス間の通信を暗号化できるようになります。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. Windows 11 BYOLのインプレースアップグレード\nWindows 11のBYOL WorkSpacesにおいて、インプレースでのアップグレードが可能になりました。 ユーザーはアプリやデータを保持したまま、より新しいWindowsバージョンへ直接移行できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. BedrockでClaude新モデルがEU推論に対応\nAmazon Bedrockにて、Claude Fable 5.2およびMythos 5.2がEU域内のクロスリージョン推論に対応しました。 欧州のデータレジデンシー要件を満たしながら利用可能です。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "digest-2026-12-24",
     "title": "【クラウドダイジェスト 12/24】",
     "published": "2026-12-24T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウドダイジェスト 12/8】",
     "published": "2026-12-08T00:00:00+09:00",
     "body": "【クラウドダイジェスト 12/8】\n📰 今日の 5 件\n🟠 1. Amazon MSK Expressのアップデート（AWS What's New）\n🟠 2. Amazon Bedrockの新コンソール登場（AWS What's New）\n🟠 3. Claude Sonnet 5.5が日本国内で利用可能（AWS What's New）\n🔵 4. SalesforceとOpenAIが「ChatGPTforce」発表（Publickey）\n🔵 5. KubeVirtがCNCFの卒業プロジェクトに昇格（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. Amazon MSK Expressのアップデート\nAmazon MSKのExpressブローカーがDeleteRecords APIをサポートしました。 指定したオフセットより前のレコードを削除可能になり、ストレージコストの削減に寄与します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Amazon Bedrockの新コンソール登場\nモデルの発見から評価、APIアクセス、モニタリングまでを統合した新しいAmazon Bedrockコンソールが発表されました。 組織全体での生成AIアプリケーションの構築と展開を効率化します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. Claude Sonnet 5.5が日本国内で利用可能\nAmazon Bedrockの日本リージョン間推論プロファイルに対応し、Claude Sonnet 5.5が利用可能になりました。 東京と大阪間でリクエストをルーティングしつつ、データは日本国内に保持されます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. SalesforceとOpenAIが「ChatGPTforce」発表\nSalesforceとOpenAIが提携を強化し、両社プロダクトを統合した「ChatGPTforce」を発表しました。 Salesforceの状況把握や見積もり作成などの営業対応をChatGPTを通じて実現します。\n🔗 元記事：https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. KubeVirtがCNCFの卒業プロジェクトに昇格\nKubernetes上で仮想マシンを扱える「KubeVirt」が十分成熟したとして、CNCFの卒業プロジェクトになりました。 今後はGPU対応の改善や機密機能などのさらなる強化が継続されます。\n🔗 元記事：https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "digest-2026-12-07",
-    "title": "【クラウドダイジェスト 12/7】",
-    "published": "2026-12-07T00:00:00+09:00",
-    "body": "【クラウドダイジェスト 12/7】\n📰 今日の 4 件\n🟠 1. AWS Interconnectが提供開始（AWS What's New）\n🟠 2. Amazon BedrockでGLM 5.4が利用可能に（AWS What's New）\n🔵 3. ターミナルマルチプレクサ「Rex」Mac版リリース（Publickey）\n🔵 4. Next.js 16.5でGo言語による開発が可能に（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. AWS Interconnectが提供開始\nMegaportのネットワークを利用し、データセンターや拠点からAWSへの管理されたプライベート接続が一般提供開始されました。クロスコネクトの注文やルーターの設定不要で、物理的に異なる2か所でプロビジョニングされます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Amazon BedrockでGLM 5.4が利用可能に\nZ.aiのフラグシップモデル「GLM 5.4」がAmazon Bedrockで一般提供開始されました。従来のソフトウェア開発に加え、ゲーム構築や動画作成、3D・機械モデル設計などのタスクをサポートします。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. ターミナルマルチプレクサ「Rex」Mac版リリース\nミッチェル・ハシモト氏が開発を主導するSuperlogical初のプロダクト「Rex」のMac版が正式リリースされました。Windows版もアーリーアクセスとして提供が開始されています。\n🔗 元記事：https://www.publickey1.jp/blog/26/rexmacwindows.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. Next.js 16.5でGo言語による開発が可能に\nVercelはWebアプリケーションフレームワークの最新版「Next.js 16.5」をリリースしました。これによりGo言語によるWebアプリケーション開発が可能となっています。\n🔗 元記事：https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]

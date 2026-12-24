@@ -1,5 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-24T00:00:00+09:00</updated><entry><id>digest-2026-12-24</id><title>【クラウドダイジェスト 12/24】</title><updated>2026-12-24T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/24】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-25T00:00:00+09:00</updated><entry><id>digest-2026-12-25</id><title>【クラウドダイジェスト 12/25】</title><updated>2026-12-25T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/25】
+📰 今日の 5 件
+🟠 1. EC2 M8aインスタンスがロンドンで提供開始（AWS What's New）
+🟠 2. RDSがSQL Serverの最新更新に対応（AWS What's New）
+🟠 3. ECS Service ConnectがFIPS対応（AWS What's New）
+🟠 4. Windows 11 BYOLのインプレースアップグレード（AWS What's New）
+🟠 5. BedrockでClaude新モデルがEU推論に対応（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. EC2 M8aインスタンスがロンドンで提供開始
+欧州（ロンドン）リージョンで汎用Amazon EC2 M8aインスタンスが利用可能になりました。 第5世代AMD EPYCプロセッサを搭載し、M7aと比較して最大30%のパフォーマンス向上が見込まれます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. RDSがSQL Serverの最新更新に対応
+Amazon RDS for SQL Serverが、Microsoft SQL Serverの最新の累積的更新（CU）およびGDRアップデートに対応しました。 SQL Server 2017から2025までの各バージョンが含まれています。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 3. ECS Service ConnectがFIPS対応
+Amazon ECS Service Connectが、FargateやEC2などの環境でFIPSモードをサポートしました。 FIPS準拠の暗号スイートを使用して、サービス間の通信を暗号化できるようになります。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 4. Windows 11 BYOLのインプレースアップグレード
+Windows 11のBYOL WorkSpacesにおいて、インプレースでのアップグレードが可能になりました。 ユーザーはアプリやデータを保持したまま、より新しいWindowsバージョンへ直接移行できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 5. BedrockでClaude新モデルがEU推論に対応
+Amazon Bedrockにて、Claude Fable 5.2およびMythos 5.2がEU域内のクロスリージョン推論に対応しました。 欧州のデータレジデンシー要件を満たしながら利用可能です。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-24</id><title>【クラウドダイジェスト 12/24】</title><updated>2026-12-24T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/24】
 📰 今日の 5 件
 🟠 1. 新しいAWS体験が4つのリージョンで利用可能に（AWS What's New）
 🟠 2. Amazon AuroraがPostgreSQLの新バージョンに対応（AWS What's New）
@@ -457,36 +495,5 @@ SalesforceとOpenAIが提携を強化し、両社プロダクトを統合した�
 ▼ 5. KubeVirtがCNCFの卒業プロジェクトに昇格
 Kubernetes上で仮想マシンを扱える「KubeVirt」が十分成熟したとして、CNCFの卒業プロジェクトになりました。 今後はGPU対応の改善や機密機能などのさらなる強化が継続されます。
 🔗 元記事：https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-07</id><title>【クラウドダイジェスト 12/7】</title><updated>2026-12-07T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/7】
-📰 今日の 4 件
-🟠 1. AWS Interconnectが提供開始（AWS What's New）
-🟠 2. Amazon BedrockでGLM 5.4が利用可能に（AWS What's New）
-🔵 3. ターミナルマルチプレクサ「Rex」Mac版リリース（Publickey）
-🔵 4. Next.js 16.5でGo言語による開発が可能に（Publickey）
-
-━━━━━━━━━━
-
-▼ 1. AWS Interconnectが提供開始
-Megaportのネットワークを利用し、データセンターや拠点からAWSへの管理されたプライベート接続が一般提供開始されました。クロスコネクトの注文やルーターの設定不要で、物理的に異なる2か所でプロビジョニングされます。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 2. Amazon BedrockでGLM 5.4が利用可能に
-Z.aiのフラグシップモデル「GLM 5.4」がAmazon Bedrockで一般提供開始されました。従来のソフトウェア開発に加え、ゲーム構築や動画作成、3D・機械モデル設計などのタスクをサポートします。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 3. ターミナルマルチプレクサ「Rex」Mac版リリース
-ミッチェル・ハシモト氏が開発を主導するSuperlogical初のプロダクト「Rex」のMac版が正式リリースされました。Windows版もアーリーアクセスとして提供が開始されています。
-🔗 元記事：https://www.publickey1.jp/blog/26/rexmacwindows.html
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 4. Next.js 16.5でGo言語による開発が可能に
-VercelはWebアプリケーションフレームワークの最新版「Next.js 16.5」をリリースしました。これによりGo言語によるWebアプリケーション開発が可能となっています。
-🔗 元記事：https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
