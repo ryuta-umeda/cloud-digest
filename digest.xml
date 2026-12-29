@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-25T00:00:00+09:00</updated><entry><id>digest-2026-12-25</id><title>【クラウドダイジェスト 12/25】</title><updated>2026-12-25T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/25】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-29T00:00:00+09:00</updated><entry><id>digest-2026-12-29</id><title>【クラウドダイジェスト 12/29】</title><updated>2026-12-29T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/29】
+📰 今日の 2 件
+🟠 1. AWS IoT CoreでP-384証明書に対応（AWS What's New）
+🟠 2. GovCloud西部で新機能を提供開始（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. AWS IoT CoreでP-384証明書に対応
+AWS IoT Coreのカスタムドメインにおいて、ECDSA P-384鍵を使用したサーバー証明書が利用可能になりました。これにより、セキュリティ要件への適合やデバイス接続の保護強化に役立ちます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. GovCloud西部で新機能を提供開始
+AWS GovCloud（US-West）リージョンで、Quickのフロー自動化、リサーチ機能、アップグレードされたチャットエージェント、新しいウェブ体験が利用可能になりました。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-25</id><title>【クラウドダイジェスト 12/25】</title><updated>2026-12-25T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/25】
 📰 今日の 5 件
 🟠 1. EC2 M8aインスタンスがロンドンで提供開始（AWS What's New）
 🟠 2. RDSがSQL Serverの最新更新に対応（AWS What's New）
@@ -457,43 +474,5 @@ Amazon Connect Customerは、顧客のメールや添付ファイルから主要
 ▼ 5. Datadogが「PG Proxy」を公開
 Datadogは、PostgreSQLの大規模処理を支える機能群を統合した「PG Proxy」をオープンソースで公開しました。 コネクションプーリングやロードバランシングなどを備えています。
 🔗 元記事：https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-08</id><title>【クラウドダイジェスト 12/8】</title><updated>2026-12-08T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/8】
-📰 今日の 5 件
-🟠 1. Amazon MSK Expressのアップデート（AWS What's New）
-🟠 2. Amazon Bedrockの新コンソール登場（AWS What's New）
-🟠 3. Claude Sonnet 5.5が日本国内で利用可能（AWS What's New）
-🔵 4. SalesforceとOpenAIが「ChatGPTforce」発表（Publickey）
-🔵 5. KubeVirtがCNCFの卒業プロジェクトに昇格（Publickey）
-
-━━━━━━━━━━
-
-▼ 1. Amazon MSK Expressのアップデート
-Amazon MSKのExpressブローカーがDeleteRecords APIをサポートしました。 指定したオフセットより前のレコードを削除可能になり、ストレージコストの削減に寄与します。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 2. Amazon Bedrockの新コンソール登場
-モデルの発見から評価、APIアクセス、モニタリングまでを統合した新しいAmazon Bedrockコンソールが発表されました。 組織全体での生成AIアプリケーションの構築と展開を効率化します。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 3. Claude Sonnet 5.5が日本国内で利用可能
-Amazon Bedrockの日本リージョン間推論プロファイルに対応し、Claude Sonnet 5.5が利用可能になりました。 東京と大阪間でリクエストをルーティングしつつ、データは日本国内に保持されます。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 4. SalesforceとOpenAIが「ChatGPTforce」発表
-SalesforceとOpenAIが提携を強化し、両社プロダクトを統合した「ChatGPTforce」を発表しました。 Salesforceの状況把握や見積もり作成などの営業対応をChatGPTを通じて実現します。
-🔗 元記事：https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 5. KubeVirtがCNCFの卒業プロジェクトに昇格
-Kubernetes上で仮想マシンを扱える「KubeVirt」が十分成熟したとして、CNCFの卒業プロジェクトになりました。 今後はGPU対応の改善や機密機能などのさらなる強化が継続されます。
-🔗 元記事：https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>

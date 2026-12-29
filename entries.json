@@ -1,5 +1,11 @@
 [
   {
+    "id": "digest-2026-12-29",
+    "title": "【クラウドダイジェスト 12/29】",
+    "published": "2026-12-29T00:00:00+09:00",
+    "body": "【クラウドダイジェスト 12/29】\n📰 今日の 2 件\n🟠 1. AWS IoT CoreでP-384証明書に対応（AWS What's New）\n🟠 2. GovCloud西部で新機能を提供開始（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. AWS IoT CoreでP-384証明書に対応\nAWS IoT Coreのカスタムドメインにおいて、ECDSA P-384鍵を使用したサーバー証明書が利用可能になりました。これにより、セキュリティ要件への適合やデバイス接続の保護強化に役立ちます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. GovCloud西部で新機能を提供開始\nAWS GovCloud（US-West）リージョンで、Quickのフロー自動化、リサーチ機能、アップグレードされたチャットエージェント、新しいウェブ体験が利用可能になりました。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "digest-2026-12-25",
     "title": "【クラウドダイジェスト 12/25】",
     "published": "2026-12-25T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウドダイジェスト 12/9】",
     "published": "2026-12-09T00:00:00+09:00",
     "body": "【クラウドダイジェスト 12/9】\n📰 今日の 5 件\n🟠 1. Amazon S3 Tablesの容量拡大（AWS What's New）\n🟠 2. Aurora DSQLのプレビュー提供（AWS What's New）\n🟠 3. AWS Supportに新機能を追加（AWS What's New）\n🟠 4. Amazon Connectのメール抽出機能（AWS What's New）\n🔵 5. Datadogが「PG Proxy」を公開（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. Amazon S3 Tablesの容量拡大\nAmazon S3 Tablesは、1テーブルバケットあたり最大10万テーブルのサポートを開始しました。 追加料金なしでデフォルト適用され、大規模なデータレイクの構築を効率化します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Aurora DSQLのプレビュー提供\nAmazon Aurora DSQLはPostgreSQL 18を含むメジャーバージョン2026.1のプレビューを開始しました。 クラスターをオンライン状態のままアップグレードできる機能が導入されています。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. AWS Supportに新機能を追加\nAWS Supportは、アカウントの検証と復旧を統合して行える「Account Resolution Center」の提供を開始しました。 ガイド付きのセルフサービスを通じて、必要な手順と進捗状況を明確に確認できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. Amazon Connectのメール抽出機能\nAmazon Connect Customerは、顧客のメールや添付ファイルから主要な詳細情報を自動抽出する機能に対応しました。 問い合わせの意図や感情、言語を識別し、対応の迅速化を支援します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. Datadogが「PG Proxy」を公開\nDatadogは、PostgreSQLの大規模処理を支える機能群を統合した「PG Proxy」をオープンソースで公開しました。 コネクションプーリングやロードバランシングなどを備えています。\n🔗 元記事：https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "digest-2026-12-08",
-    "title": "【クラウドダイジェスト 12/8】",
-    "published": "2026-12-08T00:00:00+09:00",
-    "body": "【クラウドダイジェスト 12/8】\n📰 今日の 5 件\n🟠 1. Amazon MSK Expressのアップデート（AWS What's New）\n🟠 2. Amazon Bedrockの新コンソール登場（AWS What's New）\n🟠 3. Claude Sonnet 5.5が日本国内で利用可能（AWS What's New）\n🔵 4. SalesforceとOpenAIが「ChatGPTforce」発表（Publickey）\n🔵 5. KubeVirtがCNCFの卒業プロジェクトに昇格（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. Amazon MSK Expressのアップデート\nAmazon MSKのExpressブローカーがDeleteRecords APIをサポートしました。 指定したオフセットより前のレコードを削除可能になり、ストレージコストの削減に寄与します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Amazon Bedrockの新コンソール登場\nモデルの発見から評価、APIアクセス、モニタリングまでを統合した新しいAmazon Bedrockコンソールが発表されました。 組織全体での生成AIアプリケーションの構築と展開を効率化します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. Claude Sonnet 5.5が日本国内で利用可能\nAmazon Bedrockの日本リージョン間推論プロファイルに対応し、Claude Sonnet 5.5が利用可能になりました。 東京と大阪間でリクエストをルーティングしつつ、データは日本国内に保持されます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. SalesforceとOpenAIが「ChatGPTforce」発表\nSalesforceとOpenAIが提携を強化し、両社プロダクトを統合した「ChatGPTforce」を発表しました。 Salesforceの状況把握や見積もり作成などの営業対応をChatGPTを通じて実現します。\n🔗 元記事：https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. KubeVirtがCNCFの卒業プロジェクトに昇格\nKubernetes上で仮想マシンを扱える「KubeVirt」が十分成熟したとして、CNCFの卒業プロジェクトになりました。 今後はGPU対応の改善や機密機能などのさらなる強化が継続されます。\n🔗 元記事：https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]
