@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-29T00:00:00+09:00</updated><entry><id>digest-2026-12-29</id><title>【クラウドダイジェスト 12/29】</title><updated>2026-12-29T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/29】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-30T00:00:00+09:00</updated><entry><id>digest-2026-12-30</id><title>【クラウドダイジェスト 12/30】</title><updated>2026-12-30T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/30】
+📰 今日の 2 件
+🟠 1. 組織パスによるAMIガバナンス（AWS What's New）
+🟠 2. エージェント別の通話後作業の無効化（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. 組織パスによるAMIガバナンス
+Amazon EC2で組織パスをAMIに付与し、組織やOU単位で許可リストの管理が可能になりました。個別のアカウントリストを管理することなく、大規模なAMIガバナンスを効率的に適用できます。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. エージェント別の通話後作業の無効化
+Amazon Connectにおいて、管理者個別のエージェントごとに通話後作業（ACW）を無効化できるようになりました。エージェントは通話終了後すぐに次の対応へ移行でき、必要に応じて手動でリクエストも可能です。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-29</id><title>【クラウドダイジェスト 12/29】</title><updated>2026-12-29T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/29】
 📰 今日の 2 件
 🟠 1. AWS IoT CoreでP-384証明書に対応（AWS What's New）
 🟠 2. GovCloud西部で新機能を提供開始（AWS What's New）
@@ -436,43 +453,5 @@ AWSワークロード認証情報プロバイダが、AWS Secrets Managerのリ�
 ▼ 5. AIが変革するソフトウェア開発の未来
 米ガートナーが、AIの急速な進展によってソフトウェア開発ライフサイクル（SDLC）がどのように再構築されるか、2026年以後の重要トレンドを予想しました。
 🔗 元記事：https://www.publickey1.jp/blog/26/aisdlc2026.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-09</id><title>【クラウドダイジェスト 12/9】</title><updated>2026-12-09T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/9】
-📰 今日の 5 件
-🟠 1. Amazon S3 Tablesの容量拡大（AWS What's New）
-🟠 2. Aurora DSQLのプレビュー提供（AWS What's New）
-🟠 3. AWS Supportに新機能を追加（AWS What's New）
-🟠 4. Amazon Connectのメール抽出機能（AWS What's New）
-🔵 5. Datadogが「PG Proxy」を公開（Publickey）
-
-━━━━━━━━━━
-
-▼ 1. Amazon S3 Tablesの容量拡大
-Amazon S3 Tablesは、1テーブルバケットあたり最大10万テーブルのサポートを開始しました。 追加料金なしでデフォルト適用され、大規模なデータレイクの構築を効率化します。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 2. Aurora DSQLのプレビュー提供
-Amazon Aurora DSQLはPostgreSQL 18を含むメジャーバージョン2026.1のプレビューを開始しました。 クラスターをオンライン状態のままアップグレードできる機能が導入されています。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 3. AWS Supportに新機能を追加
-AWS Supportは、アカウントの検証と復旧を統合して行える「Account Resolution Center」の提供を開始しました。 ガイド付きのセルフサービスを通じて、必要な手順と進捗状況を明確に確認できます。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 4. Amazon Connectのメール抽出機能
-Amazon Connect Customerは、顧客のメールや添付ファイルから主要な詳細情報を自動抽出する機能に対応しました。 問い合わせの意図や感情、言語を識別し、対応の迅速化を支援します。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/
-
-┄┄┄┄┄┄┄┄┄┄
-
-▼ 5. Datadogが「PG Proxy」を公開
-Datadogは、PostgreSQLの大規模処理を支える機能群を統合した「PG Proxy」をオープンソースで公開しました。 コネクションプーリングやロードバランシングなどを備えています。
-🔗 元記事：https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>
