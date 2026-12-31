@@ -1,5 +1,11 @@
 [
   {
+    "id": "digest-2026-12-31",
+    "title": "【クラウドダイジェスト 12/31】",
+    "published": "2026-12-31T00:00:00+09:00",
+    "body": "【クラウドダイジェスト 12/31】\n📰 今日の 1 件\n🟠 1. WorkSpaces PersonalがIAMロールに対応（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. WorkSpaces PersonalがIAMロールに対応\nAmazon WorkSpaces PersonalがIAMロールをサポートしました。長期間有効なアクセスキーをデスクトップに保存することなく、一時的な認証情報でAWSサービスへアクセスできるようになります。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "digest-2026-12-30",
     "title": "【クラウドダイジェスト 12/30】",
     "published": "2026-12-30T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウドダイジェスト 12/11】",
     "published": "2026-12-11T00:00:00+09:00",
     "body": "【クラウドダイジェスト 12/11】\n📰 今日の 1 件\n🟠 1. OpenSearchがS3構造化データの取り込みをサポート（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. OpenSearchがS3構造化データの取り込みをサポート\nAmazon OpenSearch Serviceは、S3上の構造化データに対するインテリジェントな取り込み機能に対応しました。 パイプラインを構築することなく、コンソールやAPIから簡単に検索可能な状態にできます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "digest-2026-12-10",
-    "title": "【クラウドダイジェスト 12/10】",
-    "published": "2026-12-10T00:00:00+09:00",
-    "body": "【クラウドダイジェスト 12/10】\n📰 今日の 5 件\n🟠 1. AWS Quickの音声会話機能（プレビュー）（AWS What's New）\n🟠 2. Redshiftの権限設定を簡易化（AWS What's New）\n🟠 3. AWS Transformで.NET検証機能（AWS What's New）\n🟠 4. Secrets Managerのリージョン冗長化（AWS What's New）\n🔵 5. AIが変革するソフトウェア開発の未来（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. AWS Quickの音声会話機能（プレビュー）\nカレンダーやメールなどの情報について、AWS Quickと音声で会話できるようになりました（プレビュー）。移動中やタイピングが難しい状況で、未読メールの確認や返信の作成依頼などが可能です。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Redshiftの権限設定を簡易化\nAmazon Redshiftで複数ウェアハウス間のフェデレーション権限設定が簡素化されました。一度定義したデータ権限がアカウント内の全ウェアハウスで自動適用されます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. AWS Transformで.NET検証機能\nAWS Transformの.NET近代化向け検証機能がプレビュー提供開始されました。コード完全性やUI、機能の検証を行い、差異が見つかった場合はコードを自動で修正します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. Secrets Managerのリージョン冗長化\nAWSワークロード認証情報プロバイダが、AWS Secrets Managerのリージョンフェールオーバーに対応しました。プライマリリージョン障害時に設定済み別リージョンからシークレットを取得します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. AIが変革するソフトウェア開発の未来\n米ガートナーが、AIの急速な進展によってソフトウェア開発ライフサイクル（SDLC）がどのように再構築されるか、2026年以後の重要トレンドを予想しました。\n🔗 元記事：https://www.publickey1.jp/blog/26/aisdlc2026.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]
