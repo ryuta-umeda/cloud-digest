@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2026-12-31T00:00:00+09:00</updated><entry><id>digest-2026-12-31</id><title>【クラウドダイジェスト 12/31】</title><updated>2026-12-31T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/31】
+<feed xmlns="http://www.w3.org/2005/Atom"><title>クラウドダイジェスト</title><id>https://ryuta-umeda.github.io/cloud-digest/digest.xml</id><updated>2027-01-01T00:00:00+09:00</updated><entry><id>digest-2027-01-01</id><title>【クラウドダイジェスト 1/1】</title><updated>2027-01-01T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 1/1】
+📰 今日の 2 件
+🟠 1. オペレーターの習熟度設定が拡張（AWS What's New）
+🟠 2. Amazon BedrockでKimi K3.2 Flashが利用可能に（AWS What's New）
+
+━━━━━━━━━━
+
+▼ 1. オペレーターの習熟度設定が拡張
+Amazon Connectでエージェントの習熟度が0から10の範囲で設定可能になりました。管理者によるきめ細かなルーティング制御を通じて、適切なスキルを持つ担当者への割り当てを支援します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/
+
+┄┄┄┄┄┄┄┄┄┄
+
+▼ 2. Amazon BedrockでKimi K3.2 Flashが利用可能に
+Moonshot AIのKimi K3.2 FlashがAmazon Bedrockに追加されました。高速でコスト効率に優れた処理により、文書処理や情報抽出などのユースケースに対応します。
+🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/
+
+※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-31</id><title>【クラウドダイジェスト 12/31】</title><updated>2026-12-31T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/31】
 📰 今日の 1 件
 🟠 1. WorkSpaces PersonalがIAMロールに対応（AWS What's New）
 
@@ -415,15 +432,5 @@ Amazon S3 Vectorsがサーバーアクセスログ機能に対応し、ベクタ
 ▼ 5. HashiCorpのシステムで不正アクセス検知
 HashiCorp社内の開発システムにおいて悪意ある活動が発見されたことが発表されました。ユーザーに対しては念のため設定や監視の強化を行うよう注意喚起がなされています。
 🔗 元記事：https://www.publickey1.jp/blog/26/hashicorp_1.html
-
-※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry><entry><id>digest-2026-12-11</id><title>【クラウドダイジェスト 12/11】</title><updated>2026-12-11T00:00:00+09:00</updated><content type="text">【クラウドダイジェスト 12/11】
-📰 今日の 1 件
-🟠 1. OpenSearchがS3構造化データの取り込みをサポート（AWS What's New）
-
-━━━━━━━━━━
-
-▼ 1. OpenSearchがS3構造化データの取り込みをサポート
-Amazon OpenSearch Serviceは、S3上の構造化データに対するインテリジェントな取り込み機能に対応しました。 パイプラインを構築することなく、コンソールやAPIから簡単に検索可能な状態にできます。
-🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3
 
 ※ AIによる自動要約です。正確な情報は元記事を確認してください。</content></entry></feed>

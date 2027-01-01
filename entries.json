@@ -1,5 +1,11 @@
 [
   {
+    "id": "digest-2027-01-01",
+    "title": "【クラウドダイジェスト 1/1】",
+    "published": "2027-01-01T00:00:00+09:00",
+    "body": "【クラウドダイジェスト 1/1】\n📰 今日の 2 件\n🟠 1. オペレーターの習熟度設定が拡張（AWS What's New）\n🟠 2. Amazon BedrockでKimi K3.2 Flashが利用可能に（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. オペレーターの習熟度設定が拡張\nAmazon Connectでエージェントの習熟度が0から10の範囲で設定可能になりました。管理者によるきめ細かなルーティング制御を通じて、適切なスキルを持つ担当者への割り当てを支援します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Amazon BedrockでKimi K3.2 Flashが利用可能に\nMoonshot AIのKimi K3.2 FlashがAmazon Bedrockに追加されました。高速でコスト効率に優れた処理により、文書処理や情報抽出などのユースケースに対応します。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
+  },
+  {
     "id": "digest-2026-12-31",
     "title": "【クラウドダイジェスト 12/31】",
     "published": "2026-12-31T00:00:00+09:00",
@@ -76,11 +82,5 @@
     "title": "【クラウドダイジェスト 12/14】",
     "published": "2026-12-14T00:00:00+09:00",
     "body": "【クラウドダイジェスト 12/14】\n📰 今日の 5 件\n🟠 1. Amazon BedrockでOpenAI GPT-6.3 Astraが利用可能（AWS What's New）\n🟠 2. Amazon Aurora DSQLがCloudFormationに対応（AWS What's New）\n🟠 3. RDS SQL ServerとOracleがクロスリージョンバックアップに対応（AWS What's New）\n🟠 4. Amazon S3 Vectorsがサーバーアクセスログをサポート（AWS What's New）\n🔵 5. HashiCorpのシステムで不正アクセス検知（Publickey）\n\n━━━━━━━━━━\n\n▼ 1. Amazon BedrockでOpenAI GPT-6.3 Astraが利用可能\n複雑なコーディングや視覚デザイン、専門的な業務に対応するフラグシップモデル「OpenAI GPT-6.3 Astra」がAmazon Bedrockで一般提供を開始しました。文脈の保持能力や処理速度が向上しており、多様なプロフェッショナル向けワークフローをサポートします。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 2. Amazon Aurora DSQLがCloudFormationに対応\nAmazon Aurora DSQLが変更データキャプチャ（CDC）ストリームのAWS CloudFormationに対応しました。新しいリソースを使用して、クラスターやKinesisターゲットと同じスタック内でCDCストリームをコードとして管理できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 3. RDS SQL ServerとOracleがクロスリージョンバックアップに対応\nAmazon RDS for SQL ServerおよびOracleにおいて、追加のストレージボリュームを使用するDBインスタンスのクロスリージョン自動バックアップがサポートされました。災害復旧対策の選択肢として活用可能です。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 4. Amazon S3 Vectorsがサーバーアクセスログをサポート\nAmazon S3 Vectorsがサーバーアクセスログ機能に対応し、ベクターバケットやインデックスへのリクエスト詳細な記録が可能になりました。セキュリティ監査やコスト配分などに活用でき、ログ配信自体は追加料金なしで利用できます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/\n\n┄┄┄┄┄┄┄┄┄┄\n\n▼ 5. HashiCorpのシステムで不正アクセス検知\nHashiCorp社内の開発システムにおいて悪意ある活動が発見されたことが発表されました。ユーザーに対しては念のため設定や監視の強化を行うよう注意喚起がなされています。\n🔗 元記事：https://www.publickey1.jp/blog/26/hashicorp_1.html\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
-  },
-  {
-    "id": "digest-2026-12-11",
-    "title": "【クラウドダイジェスト 12/11】",
-    "published": "2026-12-11T00:00:00+09:00",
-    "body": "【クラウドダイジェスト 12/11】\n📰 今日の 1 件\n🟠 1. OpenSearchがS3構造化データの取り込みをサポート（AWS What's New）\n\n━━━━━━━━━━\n\n▼ 1. OpenSearchがS3構造化データの取り込みをサポート\nAmazon OpenSearch Serviceは、S3上の構造化データに対するインテリジェントな取り込み機能に対応しました。 パイプラインを構築することなく、コンソールやAPIから簡単に検索可能な状態にできます。\n🔗 元記事：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3\n\n※ AIによる自動要約です。正確な情報は元記事を確認してください。"
   }
 ]

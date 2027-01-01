@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-31T00:30:22.129667+00:00",
+  "last_run": "2027-01-01T00:46:54.922808+00:00",
   "seen": {
     "AWS Security Bulletins:0b49d095e870944cd982c6c85b86e7e3ba196df7": "2026-12-16",
     "AWS Security Bulletins:10fa4ce2a576a790f85294c1832571731209d79d": "2026-12-17",
@@ -7,7 +7,6 @@
     "AWS Security Bulletins:1e8597b7802980ed894dd812925da49e9ed30133": "2026-12-15",
     "AWS Security Bulletins:1eb12711994dc55f5ad413395c5e64aada9ee0be": "2026-12-17",
     "AWS Security Bulletins:23dcf37b14e12ee60fe0ae628b33b7c326197db5": "2026-12-31",
-    "AWS Security Bulletins:301f9fb3aad7770755b621802a7ed8afd52f016f": "2026-12-01",
     "AWS Security Bulletins:30e7f0996303be5c9708cf4dea67bd74b30915c3": "2026-12-02",
     "AWS Security Bulletins:3c9685ecc64986048b9331cf6166fc5bd96ae241": "2026-12-16",
     "AWS Security Bulletins:3d78b0e36d08266270b4a2c36a0931843f9bfe04": "2026-12-14",
@@ -62,7 +61,6 @@
     "Google Cloud Security Bulletins:tag:google.com,2016:google-cloud-security-bulletins#gcp-2026-100": "2026-12-22",
     "Google Cloud Security Bulletins:tag:google.com,2016:google-cloud-security-bulletins#gcp-2026-101": "2026-12-22",
     "Google Cloud Security Bulletins:tag:google.com,2016:google-cloud-security-bulletins#gcp-2026-102": "2026-12-23",
-    "JPCERT/CC:https://www.jpcert.or.jp/at/2026/at260036.html": "2026-12-01",
     "JPCERT/CC:https://www.jpcert.or.jp/at/2026/at260037.html": "2026-12-09",
     "JPCERT/CC:https://www.jpcert.or.jp/at/2026/at260038.html": "2026-12-09",
     "JPCERT/CC:https://www.jpcert.or.jp/at/2026/at260039.html": "2026-12-10",
